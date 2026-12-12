@@ -1,0 +1,67 @@
+/* =====================================
+   RESET GLOBAL
+===================================== */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =====================================
+   DOCUMENTO
+===================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* =====================================
+   ELEMENTOS MULTIMEDIA
+===================================== */
+
+img,
+picture,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* =====================================
+   LISTAS
+===================================== */
+
+ul,
+ol {
+  list-style-position: inside;
+}
+
+/* =====================================
+   ENLACES
+===================================== */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =====================================
+   FORMULARIOS
+===================================== */
+
+input,
+textarea,
+button,
+select {
+  font: inherit;
+}

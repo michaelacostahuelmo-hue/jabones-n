@@ -1,0 +1,166 @@
+/* =====================================
+   FLEXBOX
+===================================== */
+
+@mixin flex-center($direction: row, $gap: 0) {
+  display: flex;
+  flex-direction: $direction;
+  justify-content: center;
+  align-items: center;
+  gap: $gap;
+}
+
+/* =====================================
+   FLEX ENTRE ELEMENTOS
+===================================== */
+
+@mixin flex-between($direction: row) {
+  display: flex;
+  flex-direction: $direction;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* =====================================
+   TRANSICIONES
+===================================== */
+
+@mixin transition($duration: 0.3s) {
+  transition: all $duration ease;
+}
+
+/* =====================================
+   SOMBRA BÁSICA
+===================================== */
+
+@mixin card-shadow {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* =====================================
+   SOMBRA HOVER
+===================================== */
+
+@mixin card-shadow-hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* =====================================
+   BOTÓN BASE
+===================================== */
+
+@mixin button-base {
+  border: none;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+/* =====================================
+   IMAGEN RESPONSIVE
+===================================== */
+
+@mixin responsive-image {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* =====================================
+   GRID RESPONSIVE
+===================================== */
+
+@mixin grid-columns($columns, $gap: 20px) {
+  display: grid;
+  grid-template-columns: repeat($columns, 1fr);
+  gap: $gap;
+}
+
+/* =====================================
+   CENTRADO ABSOLUTO
+===================================== */
+
+@mixin absolute-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =====================================
+   TEXTO TRUNCADO
+===================================== */
+
+@mixin text-ellipsis {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* =====================================
+   BORDES REDONDEADOS
+===================================== */
+
+@mixin rounded($radius: 10px) {
+  border-radius: $radius;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@mixin responsive($breakpoint) {
+  @media screen and (max-width: $breakpoint) {
+    @content;
+  }
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@mixin tablet {
+  @media screen and (max-width: 768px) {
+    @content;
+  }
+}
+
+/* =====================================
+   MÓVIL
+===================================== */
+
+@mixin mobile {
+  @media screen and (max-width: 480px) {
+    @content;
+  }
+}
+
+/* =====================================
+   ANIMACIÓN SUAVE
+===================================== */
+
+@mixin hover-lift($distance: -5px) {
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: translateY($distance);
+  }
+}
+
+/* =====================================
+   ESTILO TARJETA
+===================================== */
+
+@mixin card-base {
+  background: #ffffff;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+
+  @include card-shadow;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}

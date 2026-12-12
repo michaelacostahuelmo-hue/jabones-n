@@ -1,0 +1,159 @@
+@use "../utilities/variables" as *;
+
+/* =====================================
+   FOOTER PRINCIPAL
+===================================== */
+
+footer {
+  text-align: center;
+
+  padding: 20px;
+
+  background-color: rgba(231, 230, 239, 0.9);
+
+  color: rgba(55, 152, 70, 0.71);
+
+  margin-top: 40px;
+
+  a {
+    color: $color-naranja;
+
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+
+    &:hover {
+      text-decoration: underline;
+    }
+
+    &:focus {
+      outline: 2px solid $color-dorado;
+      outline-offset: 2px;
+    }
+
+    &:active {
+      transform: scale(0.98);
+    }
+  }
+}
+
+/* =====================================
+   FOOTER SIMPLE
+===================================== */
+
+.footer-simple {
+  text-align: center;
+
+  padding: 20px;
+
+  background-color: rgba(231, 230, 239, 0.9);
+
+  margin-top: 40px;
+}
+
+/* =====================================
+   CONTENEDOR ENLACES FOOTER
+===================================== */
+
+.footer-links {
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 15px;
+
+  margin-top: 10px;
+}
+
+/* =====================================
+   REDES SOCIALES
+===================================== */
+
+.footer-social {
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  gap: 15px;
+
+  margin-top: 15px;
+
+  a {
+    font-size: 1.4rem;
+
+    transition: all 0.3s ease;
+
+    &:hover {
+      transform: translateY(-3px);
+    }
+  }
+}
+
+/* =====================================
+   ICONOS REDES
+===================================== */
+
+.fa-whatsapp {
+  color: #25d366;
+}
+
+.fa-instagram {
+  color: #e4405f;
+}
+
+.fa-facebook {
+  color: #1877f2;
+}
+
+/* =====================================
+   COPYRIGHT
+===================================== */
+
+.footer-copy {
+  margin-top: 15px;
+
+  font-size: 0.9rem;
+
+  opacity: 0.8;
+}
+
+/* =====================================
+   RESPONSIVE TABLET
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+  .footer-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-social {
+    gap: 10px;
+  }
+
+}
+
+/* =====================================
+   RESPONSIVE MÓVILES PEQUEÑOS
+===================================== */
+
+@media screen and (max-width: 480px) {
+
+  footer {
+    padding: 15px;
+  }
+
+  .footer-social a {
+    font-size: 1.2rem;
+  }
+
+  .footer-copy {
+    font-size: 0.8rem;
+  }
+
+}

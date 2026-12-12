@@ -1,0 +1,139 @@
+/* =====================================
+   TIPOGRAFÍAS
+===================================== */
+
+$font-principal: Arial, sans-serif;
+
+$font-logo: "Ephesis", cursive;
+
+/* =====================================
+   COLORES PRINCIPALES
+===================================== */
+
+$color-verde: #319d31;
+
+$color-verde-navbar: rgb(67, 151, 103);
+
+$color-texto: #333333;
+
+$color-texto-secundario: #444444;
+
+$color-blanco: #ffffff;
+
+$color-naranja: #ff7f50;
+
+$color-naranja-hover: #ff5722;
+
+$color-dorado: #ffb300;
+
+$color-borde: #dddddd;
+
+/* =====================================
+   BOTONES ESPECÍFICOS
+===================================== */
+
+$color-comprar: #7cb342;
+
+$color-contacto: #ff9800;
+
+/* =====================================
+   REDES SOCIALES
+===================================== */
+
+$color-whatsapp: #25d366;
+
+$color-instagram: #e4405f;
+
+$color-facebook: #1877f2;
+
+/* =====================================
+   FONDOS
+===================================== */
+
+$color-header-bg: rgba(219, 219, 227, 0.84);
+
+$color-footer-bg: rgba(231, 230, 239, 0.9);
+
+$color-footer-texto: rgba(55, 152, 70, 0.71);
+
+/* =====================================
+   BORDES
+===================================== */
+
+$color-borde-header: #541212;
+
+/* =====================================
+   SOMBRAS
+===================================== */
+
+$sombra-suave: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+$sombra-media: 0 6px 15px rgba(0, 0, 0, 0.15);
+
+$sombra-fuerte: 0 10px 25px rgba(0, 0, 0, 0.2);
+
+$sombra-focus: 0 0 15px rgba(255, 179, 0, 0.8);
+
+/* =====================================
+   BORDES REDONDEADOS
+===================================== */
+
+$radio-sm: 5px;
+
+$radio-md: 8px;
+
+$radio-lg: 10px;
+
+$radio-xl: 15px;
+
+/* =====================================
+   CONTENEDORES
+===================================== */
+
+$container-max: 1200px;
+
+/* =====================================
+   ESPACIADOS
+===================================== */
+
+$spacing-xs: 5px;
+
+$spacing-sm: 10px;
+
+$spacing-md: 20px;
+
+$spacing-lg: 30px;
+
+$spacing-xl: 40px;
+
+/* =====================================
+   TRANSICIONES
+===================================== */
+
+$transition-fast: 0.3s ease;
+
+$transition-normal: 0.4s ease;
+
+$transition-slow: 0.6s ease;
+
+/* =====================================
+   BREAKPOINTS
+===================================== */
+
+$mobile: 480px;
+
+$tablet: 768px;
+
+$desktop: 1024px;
+
+$wide: 1200px;
+
+/* =====================================
+   Z-INDEX
+===================================== */
+
+$z-navbar: 100;
+
+$z-modal: 500;
+
+$z-whatsapp: 1000;
