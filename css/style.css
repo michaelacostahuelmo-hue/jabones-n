@@ -1,0 +1,994 @@
+@import url('https://fonts.googleapis.com/css2?family=Ephesis&display=swap');
+
+/* =====================================
+ RESET GENERAL
+===================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* =====================================
+ ANIMACIONES
+===================================== */
+
+@keyframes entradaTitulo {
+  0% {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes logo3D {
+  0% {
+    opacity: 0;
+    transform: perspective(600px) rotateY(-90deg);
+  }
+
+  100% {
+    opacity: 1;
+    transform: perspective(600px) rotateY(0deg);
+  }
+}
+
+/* =====================================
+ BODY
+===================================== */
+
+body {
+  font-family: Arial, sans-serif;
+
+  background-image:
+    linear-gradient(
+      rgba(255, 255, 255, 0.75),
+      rgba(255, 255, 255, 0.75)
+    ),
+    url("../assets/descarga.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  color: #444;
+  min-height: 100vh;
+}
+
+/* =====================================
+ HEADER
+===================================== */
+
+header {
+  background-color: transparent;
+  border-bottom: none;
+  padding: 0;
+}
+
+/* =====================================
+ TITULOS
+===================================== */
+
+h1.secundario {
+  color: rgb(15, 129, 42);
+}
+
+h1.acento {
+  color: rgb(255, 179, 0);
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #333;
+  font-weight: 700;
+}
+
+h3 {
+  margin-bottom: 10px;
+  color: #4f4e59;
+}
+
+h4 {
+  color: #319d31;
+}
+
+p {
+  line-height: 1.6;
+  color: #444;
+}
+
+/* =====================================
+ CONTENIDO PRINCIPAL
+===================================== */
+
+main {
+  max-width: 1200px;
+  margin: 40px auto;
+  background-color: rgba(255, 255, 255, 0.92);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+section {
+  padding: 20px 0;
+  margin-bottom: 20px;
+}
+
+ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+li {
+  margin-bottom: 5px;
+}
+/* =====================================
+ NAVBAR FLOR DEL VALLE
+===================================== */
+
+.navbar {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid #e8e2d7;
+  padding: 10px 0;
+  min-height: 120px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.navbar .container {
+  display: flex;
+  align-items: center;
+}
+
+/* =====================================
+ LOGO NAVBAR
+===================================== */
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0 auto;
+}
+
+.navbar-logo {
+  height: auto;
+  width: 220px;
+  max-width: 100%;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover .navbar-logo {
+  transform: scale(1.05);
+  filter: brightness(1.05);
+}
+
+/* =====================================
+ MENÚ PRINCIPAL
+===================================== */
+
+.navbar-nav {
+  gap: 1rem;
+}
+
+.nav-link {
+  color: #5d7a5d !important;
+  font-weight: 500;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 10px 15px;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+}
+
+.nav-link:hover {
+  color: #c8a96b !important;
+  background-color: rgba(200, 169, 107, 0.08);
+}
+
+.nav-link.active {
+  color: #c8a96b !important;
+  font-weight: 700;
+}
+
+/* =====================================
+ BOTÓN HAMBURGUESA
+===================================== */
+
+.navbar-toggler {
+  border: 2px solid #5d7a5d;
+  border-radius: 8px;
+  padding: 8px;
+  transition: all 0.3s ease;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+  outline: 2px solid #c8a96b;
+  outline-offset: 2px;
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0.5);
+}
+
+.navbar-toggler:hover {
+  background-color: #f8f5ed;
+  border-color: #c8a96b;
+}
+/* =====================================
+ RESPONSIVE TABLET
+===================================== */
+
+/* =====================================
+ RESPONSIVE TABLET
+===================================== */
+
+@media (max-width: 992px) {
+
+  .navbar {
+    min-height: auto;
+    padding: 10px;
+  }
+
+  .navbar-logo {
+    width: 180px;
+    height: auto;
+  }
+
+  .navbar-collapse {
+    text-align: center;
+    padding-top: 15px;
+    margin-top: 10px;
+  }
+
+  .navbar-nav {
+    gap: 0;
+  }
+
+  .nav-link {
+    margin: 4px 0;
+    padding: 12px;
+  }
+
+}
+
+/* =====================================
+ RESPONSIVE MOBILE
+===================================== */
+
+@media (max-width: 768px) {
+
+  .navbar-logo {
+    width: 150px;
+    height: auto;
+  }
+
+  .nav-link {
+    font-size: 0.95rem;
+    padding: 12px;
+  }
+
+}
+
+/* =====================================
+ RESPONSIVE MÓVILES PEQUEÑOS
+===================================== */
+
+@media (max-width: 480px) {
+
+  .navbar-logo {
+    width: 130px;
+    height: auto;
+  }
+
+  .nav-link {
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+  }
+
+}
+/* =====================================
+ GRID INDEX
+===================================== */
+
+.contenedor-grid {
+  display: grid;
+  gap: 20px;
+
+  grid-template-areas:
+    "hero"
+    "tipos"
+    "productos"
+    "testimonios";
+}
+
+.hero {
+  grid-area: hero;
+  animation: entradaTitulo 1.5s ease-out;
+}
+
+.tipos-jabones {
+  grid-area: tipos;
+}
+
+.productos {
+  grid-area: productos;
+}
+
+.testimonios {
+  grid-area: testimonios;
+}
+
+/* =====================================
+ HERO
+===================================== */
+
+.hero img {
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.15);
+}
+
+.hero h2 {
+  margin-top: 20px;
+  color: #5d7a5d;
+}
+
+/* =====================================
+ SOBRE NOSOTROS
+===================================== */
+
+.sobre-grid {
+  display: grid;
+  gap: 20px;
+
+  grid-template-areas:
+    "titulo"
+    "historia"
+    "valores";
+}
+
+.sobre-titulo {
+  grid-area: titulo;
+  text-align: center;
+}
+
+.sobre-historia {
+  grid-area: historia;
+}
+
+.sobre-historia img {
+  border-radius: 50%;
+  border: 5px solid #e8e2d7;
+  box-shadow: 0 5px 15px rgba(0,0,0,.15);
+}
+
+.sobre-historia h3 {
+  color: #5d7a5d;
+  font-weight: 700;
+}
+
+.sobre-valores {
+  grid-area: valores;
+}
+
+/* =====================================
+ MENÚ
+===================================== */
+
+.menu-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.menu-intro {
+  text-align: center;
+}
+
+.catalogo-productos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+/* =====================================
+ PRODUCTOS
+===================================== */
+
+.producto-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  overflow: hidden;
+
+  box-shadow: 0 2px 10px rgba(0,0,0,.1);
+
+  transition:
+    transform .3s ease,
+    box-shadow .3s ease;
+}
+
+.producto-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 10px 20px rgba(0,0,0,.15);
+}
+
+/* =====================================
+ LUGARES DE ENTREGA
+===================================== */
+
+.entrega-grid {
+  display: grid;
+  gap: 20px;
+
+  grid-template-areas:
+    "info"
+    "zonas"
+    "extra";
+}
+
+.entrega-info {
+  grid-area: info;
+}
+
+.entrega-zonas {
+  grid-area: zonas;
+}
+
+.entrega-extra {
+  grid-area: extra;
+}
+
+.entrega-zonas .card {
+  height: 100%;
+}
+
+/* =====================================
+ MAPA
+===================================== */
+
+.entrega-mapa iframe,
+.entrega-mapa img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* =====================================
+ IMÁGENES GENERALES
+===================================== */
+
+.hero img,
+.imagen-taller img,
+.card-img-top,
+.entrega-mapa img {
+  width: 100%;
+  max-width: 100%;
+  display: block;
+}
+
+/* =====================================
+ CONTENEDORES
+===================================== */
+
+.container {
+  max-width: 1200px;
+}
+
+.row {
+  margin-top: 20px;
+}
+/* =====================================
+ CAROUSEL
+===================================== */
+
+.carousel {
+  margin-top: 20px;
+}
+
+.carousel-inner {
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.carousel img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+/* =====================================
+ CARDS
+===================================== */
+
+.card {
+  background: #ffffff;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  width: 100%;
+  cursor: pointer;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  overflow: hidden;
+  width: 100%;
+  cursor: pointer;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    border-color: rgba(212, 175, 55, 0.5);
+  }
+}
+
+carousel {
+  margin-top: 20px;
+}
+
+.carousel-inner {
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.carousel img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* =====================================
+ BOTONES
+===================================== */
+
+/* =====================================
+   BOTONES
+===================================== */
+
+.btn {
+  transition: all 0.3s ease;
+  border-radius: 8px;
+}
+
+.btn-success {
+  background-color: #5d7a5d;
+  border-color: #5d7a5d;
+}
+
+.btn-success:hover {
+  background-color: #4c654c;
+  border-color: #4c654c;
+  transform: translateY(-3px);
+}
+
+.btn-outline-success {
+  color: #5d7a5d;
+  border-color: #5d7a5d;
+}
+
+.btn-outline-success:hover {
+  background-color: #5d7a5d;
+  border-color: #5d7a5d;
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+.btn:focus {
+  box-shadow: 0 0 0 0.25rem rgba(200, 169, 107, 0.4);
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* =====================================
+   FORMULARIOS
+===================================== */
+
+.form-control {
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #319d31;
+  box-shadow: 0 0 8px rgba(49, 157, 49, 0.3);
+}
+
+.form-label {
+  font-weight: 600;
+}
+
+/* =====================================
+   FORMULARIO CONTACTO
+===================================== */
+
+.card.shadow {
+  border-radius: 15px;
+}
+
+textarea.form-control {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* =====================================
+   REDES CONTACTO
+===================================== */
+
+.fa-whatsapp {
+  color: #25d366;
+}
+
+.fa-instagram {
+  color: #e4405f;
+}
+
+.fa-facebook {
+  color: #1877f2;
+}
+
+.btn i {
+  margin-right: 6px;
+}
+
+/* =====================================
+   CARRITO MENÚ
+===================================== */
+
+#contador-carrito {
+  font-size: 0.75rem;
+}
+
+.modal-content {
+  border-radius: 15px;
+}
+
+#infoPago {
+  border-radius: 10px;
+}
+/* =====================================
+ RESPONSIVE TABLET
+===================================== */
+
+@media screen and (min-width: 768px) {
+
+  .productos-populares,
+  .catalogo-productos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+/* =====================================
+ RESPONSIVE DESKTOP
+===================================== */
+
+@media screen and (min-width: 1024px) {
+
+  .contenedor-grid {
+    grid-template-columns: 2fr 1fr;
+
+    grid-template-areas:
+      "hero hero"
+      "tipos productos"
+      "testimonios testimonios";
+  }
+
+  .tipos-jabones {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .productos-populares {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .sobre-grid {
+    grid-template-columns: 2fr 1fr;
+
+    grid-template-areas:
+      "titulo titulo"
+      "historia historia"
+      "valores valores";
+  }
+
+  .catalogo-productos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .entrega-grid {
+    grid-template-columns: 1fr 1fr;
+
+    grid-template-areas:
+      "info zonas"
+      "extra extra";
+  }
+
+}
+
+/* =====================================
+ EFECTOS GENERALES
+===================================== */
+
+a,
+button,
+.btn,
+.boton,
+.card,
+.nav-link {
+  transition: all 0.3s ease;
+}
+
+a:hover,
+button:hover,
+.btn:hover,
+.boton:hover {
+  opacity: 0.95;
+}
+
+a:focus,
+button:focus,
+.btn:focus,
+.boton:focus {
+  outline: 2px solid #c8a96b;
+  outline-offset: 2px;
+}
+
+/* =====================================
+ FOOTER
+===================================== */
+
+.footer-simple {
+  text-align: center;
+  padding: 25px 20px;
+  background-color: rgba(231, 230, 239, 0.95);
+  margin-top: 40px;
+}
+
+.footer-simple p {
+  margin-bottom: 10px;
+  color: #5d7a5d;
+}
+
+.footer-simple a {
+  color: #5d7a5d;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-simple a:hover {
+  color: #c8a96b;
+  transform: scale(1.2);
+}
+
+.footer-simple .bi-instagram,
+.footer-simple .bi-facebook {
+  font-size: 1.3rem;
+}
+
+.footer-links a {
+  color: #5d7a5d;
+}
+
+.footer-links a:hover {
+  color: #c8a96b;
+  text-decoration: none;
+}
+
+/* =====================================
+ WHATSAPP FLOTANTE
+===================================== */
+
+.whatsapp-float {
+  position: fixed;
+
+  width: 60px;
+  height: 60px;
+
+  bottom: 20px;
+  right: 20px;
+
+  background-color: #25D366;
+  color: white;
+
+  border-radius: 50%;
+
+  text-align: center;
+
+  font-size: 30px;
+  line-height: 60px;
+
+  text-decoration: none;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+
+  z-index: 1000;
+
+  transition: all 0.3s ease;
+}
+
+.whatsapp-float:hover {
+  background-color: #1ebe57;
+  color: white;
+  transform: scale(1.1);
+}
+
+/* =====================================
+ RESPONSIVE MOBILE
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+  main {
+    margin: 15px;
+    padding: 20px;
+  }
+
+  section {
+    padding: 15px 0;
+  }
+
+  h2 {
+    font-size: 1.7rem;
+  }
+
+  h3 {
+    font-size: 1.2rem;
+  }
+
+  .carousel img {
+    height: 250px;
+  }
+
+  .card-img-top {
+    height: 180px;
+  }
+
+  .btn,
+  .boton {
+    width: 100%;
+  }
+
+  .whatsapp-float {
+    width: 55px;
+    height: 55px;
+    line-height: 55px;
+    font-size: 28px;
+  }
+
+}
+
+/* =====================================
+ RESPONSIVE MOVILES PEQUEÑOS
+===================================== */
+
+@media screen and (max-width: 480px) {
+
+  main {
+    margin: 10px;
+    padding: 15px;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  h3 {
+    font-size: 1.1rem;
+  }
+
+  .carousel img {
+    height: 200px;
+  }
+
+  .card-img-top {
+    height: 160px;
+  }
+
+  .footer-simple {
+    padding: 20px 15px;
+  }
+
+  .whatsapp-float {
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    font-size: 25px;
+    right: 15px;
+    bottom: 15px;
+  }
+
+}
+
+/* =====================================
+ UTILIDADES
+===================================== */
+
+.text-center {
+  text-align: center;
+}
+
+.shadow {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+.rounded {
+  border-radius: 12px !important;
+}
+@media (max-width: 768px) {
+  body {
+    background-attachment: scroll;
+    background-position: center center;
+  }
+}
+/* =====================================
+   MENU HAMBURGUESA MOBILE
+===================================== */
+
+@media (max-width: 991.98px) {
+
+  .navbar-brand {
+    margin: 0;
+  }
+
+  .navbar-collapse {
+    margin-top: 15px;
+    padding: 15px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+
+  .navbar-nav {
+    text-align: center;
+  }
+
+  .nav-link {
+    padding: 12px;
+    border-bottom: 1px solid #f1f1f1;
+  }
+
+  .nav-link:last-child {
+    border-bottom: none;
+  }
+}
