@@ -1,0 +1,52 @@
+/* =====================================
+   FLOR DEL VALLE NATURAL ELEGANCE
+   ARCHIVO: main.scss
+===================================== */
+
+
+/* =====================================
+   1. UTILITIES
+   VARIABLES, MIXINS Y ANIMACIONES
+===================================== */
+
+@use "utilities/variables";
+@use "utilities/mixins";
+@use "utilities/animations";
+
+
+/* =====================================
+   2. BASE
+   ESTILOS GENERALES
+===================================== */
+
+@use "base/reset";
+@use "base/base";
+@use "base/tipografia";
+
+
+/* =====================================
+   3. LAYOUT
+   ESTRUCTURA DE LA PÁGINA
+===================================== */
+
+@use "layout/header";
+@use "layout/nav";
+@use "layout/footer";
+
+
+/* =====================================
+   4. COMPONENTS
+   ELEMENTOS REUTILIZABLES
+===================================== */
+
+@use "components/buttons";
+@use "components/cards";
+@use "components/forms";
+@use "components/grid";
+@use "components/social";
+
+
+/* =====================================
+   FIN DEL ARCHIVO MAIN.SCSS
+   FLOR DEL VALLE NATURAL ELEGANCE
+===================================== */

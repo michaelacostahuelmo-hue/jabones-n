@@ -1,0 +1,284 @@
+/* =====================================
+   FLOR DEL VALLE NATURAL ELEGANCE
+   ARCHIVO: _variables.scss
+===================================== */
+
+
+/* =====================================
+   1. TIPOGRAFÍAS
+===================================== */
+
+$font-principal: Arial, sans-serif;
+
+$font-logo: "Ephesis", cursive;
+
+
+/* =====================================
+   2. COLORES PRINCIPALES
+===================================== */
+
+// Verde principal utilizado en títulos
+$color-verde: #319d31;
+
+// Verde salvia utilizado en navegación
+$color-verde-salvia: #5d7a5d;
+
+// Verde oscuro para efectos hover
+$color-verde-oscuro: #4c654c;
+
+// Navbar blanco
+$color-verde-navbar: #ffffff;
+
+// Dorado elegante
+$color-dorado-suave: #c8a96b;
+
+// Dorado original
+$color-dorado: #ffb300;
+
+// Colores de texto
+$color-texto: #333333;
+
+$color-texto-secundario: #444444;
+
+// Colores neutros
+$color-blanco: #ffffff;
+
+$color-negro: #000000;
+
+// Colores complementarios
+$color-naranja: #ff7f50;
+
+$color-naranja-hover: #ff5722;
+
+// Bordes
+$color-borde: #dddddd;
+
+$color-borde-suave: #e8e2d7;
+
+
+/* =====================================
+   3. BOTONES ESPECÍFICOS
+===================================== */
+
+$color-comprar: #7cb342;
+
+$color-contacto: #ff9800;
+
+// Botones verdes
+$color-boton-verde: #5d7a5d;
+
+$color-boton-hover: #4c654c;
+
+
+/* =====================================
+   4. REDES SOCIALES
+===================================== */
+
+$color-whatsapp: #25d366;
+
+$color-whatsapp-hover: #1ebe57;
+
+$color-instagram: #e4405f;
+
+$color-facebook: #1877f2;
+
+
+/* =====================================
+   5. FONDOS
+===================================== */
+
+// Fondo del header transparente
+$color-header-bg: transparent;
+
+// Fondo del navbar
+$color-navbar-bg: #ffffff;
+
+// Fondo del contenido principal
+$color-main-bg: rgba(255, 255, 255, 0.92);
+
+// Fondo del footer
+$color-footer-bg: rgba(231, 230, 239, 0.95);
+
+// Texto del footer
+$color-footer-texto: #5d7a5d;
+
+// Fondo de tarjetas
+$color-card-bg: rgba(255, 255, 255, 0.95);
+
+// Fondo hover navegación
+$color-nav-hover-bg: rgba(200, 169, 107, 0.08);
+
+
+/* =====================================
+   6. BORDES
+===================================== */
+
+// Header sin borde
+$color-borde-header: transparent;
+
+// Borde navbar
+$color-borde-navbar: #e8e2d7;
+
+// Borde dorado transparente
+$color-borde-dorado: rgba(212, 175, 55, 0.2);
+
+// Borde dorado hover
+$color-borde-dorado-hover: rgba(212, 175, 55, 0.5);
+
+
+/* =====================================
+   7. SOMBRAS
+===================================== */
+
+$sombra-suave:
+  0 4px 10px rgba(0, 0, 0, 0.1);
+
+$sombra-media:
+  0 6px 15px rgba(0, 0, 0, 0.15);
+
+$sombra-fuerte:
+  0 10px 25px rgba(0, 0, 0, 0.2);
+
+// Sombra del navbar
+$sombra-navbar:
+  0 2px 10px rgba(0, 0, 0, 0.05);
+
+// Sombra de tarjetas
+$sombra-card:
+  0 4px 12px rgba(0, 0, 0, 0.12);
+
+// Sombra hover tarjetas
+$sombra-card-hover:
+  0 8px 24px rgba(0, 0, 0, 0.15);
+
+// Sombra de imágenes
+$sombra-imagen:
+  0 5px 15px rgba(0, 0, 0, 0.15);
+
+// Sombra de botones focus
+$sombra-focus:
+  0 0 0 0.25rem rgba(200, 169, 107, 0.4);
+
+
+/* =====================================
+   8. BORDES REDONDEADOS
+===================================== */
+
+$radio-sm: 5px;
+
+$radio-md: 8px;
+
+$radio-lg: 10px;
+
+$radio-imagen: 12px;
+
+$radio-xl: 15px;
+
+$radio-circular: 50%;
+
+
+/* =====================================
+   9. CONTENEDORES
+===================================== */
+
+$container-max: 1200px;
+
+
+/* =====================================
+   10. ESPACIADOS
+===================================== */
+
+$spacing-xs: 5px;
+
+$spacing-sm: 10px;
+
+$spacing-md: 20px;
+
+$spacing-lg: 30px;
+
+$spacing-xl: 40px;
+
+// Espaciado navbar
+$navbar-padding: 10px;
+
+// Espaciado principal
+$main-padding: 30px;
+
+
+/* =====================================
+   11. TRANSICIONES
+===================================== */
+
+$transition-fast: 0.3s ease;
+
+$transition-normal: 0.4s ease;
+
+$transition-slow: 0.6s ease;
+
+
+/* =====================================
+   12. BREAKPOINTS
+===================================== */
+
+// Móviles pequeños
+$mobile: 480px;
+
+// Tablets y móviles
+$tablet: 768px;
+
+// Navbar hamburguesa Bootstrap
+$navbar-breakpoint: 991.98px;
+
+// Desktop
+$desktop: 1024px;
+
+// Pantallas grandes
+$wide: 1200px;
+
+
+/* =====================================
+   13. Z-INDEX
+===================================== */
+
+$z-navbar: 100;
+
+$z-modal: 500;
+
+$z-whatsapp: 1000;
+
+
+/* =====================================
+   14. MEDIDAS DEL LOGO
+===================================== */
+
+// Logo desktop
+$logo-desktop: 220px;
+
+// Logo tablet
+$logo-tablet: 180px;
+
+// Logo móvil
+$logo-mobile: 150px;
+
+// Logo móvil pequeño
+$logo-small: 130px;
+
+
+/* =====================================
+   15. MEDIDAS DEL CARRUSEL
+===================================== */
+
+$carousel-desktop: 500px;
+
+$carousel-mobile: 250px;
+
+$carousel-small: 200px;
+
+
+/* =====================================
+   16. ANIMACIONES
+===================================== */
+
+$animacion-titulo: 1.5s ease-out;
+
+$animacion-hover: 0.3s ease;
