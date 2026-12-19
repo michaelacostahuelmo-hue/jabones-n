@@ -1,0 +1,298 @@
+/* =====================================
+   FLOR DEL VALLE NATURAL ELEGANCE
+   ARCHIVO: _tipografia.scss
+===================================== */
+
+@use "../utilities/variables" as *;
+
+
+/* =====================================
+   1. TÍTULOS PRINCIPALES H1
+===================================== */
+
+h1 {
+
+  font-family: $font-principal;
+
+  font-size: 2.5rem;
+
+  font-weight: 700;
+
+  color: $verde;
+
+  text-align: center;
+
+  line-height: 1.2;
+
+  margin-bottom: $spacing-md;
+
+  overflow-wrap: break-word;
+
+
+  /* TÍTULO SECUNDARIO */
+
+  &.secundario {
+
+    color: rgb(15, 129, 42);
+
+  }
+
+
+  /* TÍTULO ACENTO */
+
+  &.acento {
+
+    color: $dorado;
+
+  }
+
+}
+
+
+/* =====================================
+   2. TÍTULOS DECORATIVOS
+   FUENTE EPHESIS
+===================================== */
+
+.titulo-logo,
+.titulo-ephesis {
+
+  font-family: $font-logo;
+
+  font-size: 4.5rem;
+
+  font-weight: 400;
+
+  color: $verde;
+
+  text-align: center;
+
+  line-height: 1.2;
+
+  text-shadow: 2px 2px 6px rgba(
+    0,
+    0,
+    0,
+    0.2
+  );
+
+  overflow-wrap: break-word;
+
+}
+
+
+/* =====================================
+   3. TÍTULOS H2
+===================================== */
+
+h2 {
+
+  font-family: $font-principal;
+
+  font-size: 2rem;
+
+  margin-bottom: 15px;
+
+  color: $color-texto;
+
+  font-weight: 700;
+
+  line-height: 1.3;
+
+  overflow-wrap: break-word;
+
+}
+
+
+/* =====================================
+   4. TÍTULOS H3
+===================================== */
+
+h3 {
+
+  font-family: $font-principal;
+
+  font-size: 1.5rem;
+
+  margin-bottom: 10px;
+
+  color: #4f4e59;
+
+  font-weight: 600;
+
+  line-height: 1.4;
+
+  overflow-wrap: break-word;
+
+}
+
+
+/* =====================================
+   5. TÍTULOS H4
+===================================== */
+
+h4 {
+
+  font-family: $font-principal;
+
+  font-size: 1.25rem;
+
+  margin-bottom: 10px;
+
+  color: $verde;
+
+  font-weight: 600;
+
+  line-height: 1.4;
+
+}
+
+
+/* =====================================
+   6. PÁRRAFOS
+===================================== */
+
+p {
+
+  font-family: $font-principal;
+
+  line-height: 1.6;
+
+  color: $color-texto-secundario;
+
+}
+
+
+/* =====================================
+   7. TEXTO DESTACADO
+===================================== */
+
+strong,
+b {
+
+  font-weight: 700;
+
+}
+
+
+/* =====================================
+   8. RESPONSIVE TABLET Y MÓVIL
+===================================== */
+
+@media screen and (max-width: $tablet) {
+
+  /* H1 */
+
+  h1 {
+
+    font-size: 2rem;
+
+  }
+
+
+  /* TÍTULOS DECORATIVOS */
+
+  .titulo-logo,
+  .titulo-ephesis {
+
+    font-size: 3.5rem;
+
+  }
+
+
+  /* H2 */
+
+  h2 {
+
+    font-size: 1.7rem;
+
+  }
+
+
+  /* H3 */
+
+  h3 {
+
+    font-size: 1.2rem;
+
+  }
+
+
+  /* H4 */
+
+  h4 {
+
+    font-size: 1.1rem;
+
+  }
+
+}
+
+
+/* =====================================
+   9. RESPONSIVE MÓVILES PEQUEÑOS
+===================================== */
+
+@media screen and (max-width: $mobile) {
+
+  /* H1 */
+
+  h1 {
+
+    font-size: 1.8rem;
+
+  }
+
+
+  /* TÍTULOS DECORATIVOS */
+
+  .titulo-logo,
+  .titulo-ephesis {
+
+    font-size: 2.7rem;
+
+  }
+
+
+  /* H2 */
+
+  h2 {
+
+    font-size: 1.4rem;
+
+  }
+
+
+  /* H3 */
+
+  h3 {
+
+    font-size: 1.1rem;
+
+  }
+
+
+  /* H4 */
+
+  h4 {
+
+    font-size: 1rem;
+
+  }
+
+
+  /* PÁRRAFOS */
+
+  p {
+
+    line-height: 1.6;
+
+  }
+
+}
+
+
+/* =====================================
+   FIN DEL ARCHIVO _tipografia.scss
+   FLOR DEL VALLE NATURAL ELEGANCE
+===================================== */

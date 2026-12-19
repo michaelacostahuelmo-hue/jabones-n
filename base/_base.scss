@@ -1,0 +1,164 @@
+/* =====================================
+   FLOR DEL VALLE NATURAL ELEGANCE
+   ARCHIVO: _base.scss
+===================================== */
+
+@use "../utilities/variables" as *;
+
+
+/* =====================================
+   1. BODY
+===================================== */
+
+body {
+
+  font-family: $font-principal;
+
+  color: $color-texto-secundario;
+
+  min-height: 100vh;
+
+  /* FONDO PRINCIPAL */
+
+  background-image:
+    linear-gradient(
+      rgba(255, 255, 255, 0.75),
+      rgba(255, 255, 255, 0.75)
+    ),
+    url("../assets/jabones-artesanales-fondo.jpg");
+
+  background-size: cover;
+
+  background-position: center;
+
+  background-repeat: no-repeat;
+
+  background-attachment: fixed;
+
+}
+
+
+/* =====================================
+   2. CONTENIDO PRINCIPAL
+===================================== */
+
+main {
+
+  width: 100%;
+
+  max-width: $container-max;
+
+  margin: $spacing-xl auto;
+
+  padding: $spacing-lg;
+
+  background-color: $color-main-bg;
+
+  border-radius: $radio-lg;
+
+}
+
+
+/* =====================================
+   3. SECCIONES
+===================================== */
+
+section {
+
+  padding: $spacing-md 0;
+
+  margin-bottom: $spacing-md;
+
+}
+
+
+/* =====================================
+   4. LISTAS
+===================================== */
+
+ul,
+ol {
+
+  margin-left: $spacing-md;
+
+  margin-bottom: 15px;
+
+}
+
+li {
+
+  margin-bottom: $spacing-xs;
+
+}
+
+
+/* =====================================
+   5. FIGURAS
+===================================== */
+
+figure {
+
+  margin: $spacing-md 0;
+
+  text-align: center;
+
+
+  /* IMÁGENES */
+
+  img {
+
+    display: block;
+
+    max-width: 100%;
+
+    height: auto;
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+    border-radius: $radio-imagen;
+
+    box-shadow: $sombra-suave;
+
+  }
+
+}
+
+
+/* =====================================
+   6. DESCRIPCIÓN DE IMÁGENES
+===================================== */
+
+figcaption {
+
+  font-size: 0.85rem;
+
+  color: #555555;
+
+  margin-top: 8px;
+
+  font-style: italic;
+
+  line-height: 1.5;
+
+}
+
+
+/* =====================================
+   7. CONTENEDORES GENERALES
+===================================== */
+
+main,
+section,
+article {
+
+  min-width: 0;
+
+}
+
+
+/* =====================================
+   FIN DEL ARCHIVO _base.scss
+   FLOR DEL VALLE NATURAL ELEGANCE
+===================================== */
