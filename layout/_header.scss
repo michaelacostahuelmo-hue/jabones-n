@@ -1,0 +1,225 @@
+/* =====================================
+   FLOR DEL VALLE NATURAL ELEGANCE
+   ARCHIVO: _header.scss
+===================================== */
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+/* =====================================
+   1. HEADER PRINCIPAL
+===================================== */
+
+header {
+
+  background-color: $color-header-bg;
+
+  border-bottom: none;
+
+  padding: 0;
+
+  width: 100%;
+
+  h1 {
+
+    margin-bottom: 0;
+
+  }
+
+}
+
+
+/* =====================================
+   2. LOGO PRINCIPAL
+===================================== */
+
+.logo-principal {
+
+  text-align: center;
+
+  padding: $spacing-md 0;
+
+}
+
+
+/* =====================================
+   3. IMAGEN DEL LOGO PRINCIPAL
+===================================== */
+
+.header-logo__image {
+
+  display: block;
+
+  width: 100%;
+
+  max-width: 350px;
+
+  height: auto;
+
+  margin: 0 auto;
+
+  transition: transform $transition-fast;
+
+
+  /* EFECTO HOVER */
+
+  &:hover {
+
+    transform: scale(1.05);
+
+  }
+
+}
+
+
+/* =====================================
+   4. CONTENIDO DEL HEADER
+===================================== */
+
+.header-content {
+
+  width: 100%;
+
+  padding: $spacing-md;
+
+  text-align: center;
+
+}
+
+
+/* =====================================
+   5. SUBTÍTULO DEL HEADER
+===================================== */
+
+.header-subtitle {
+
+  color: $color-texto-secundario;
+
+  margin-top: $spacing-sm;
+
+  font-size: 1.1rem;
+
+  line-height: 1.6;
+
+}
+
+
+/* =====================================
+   6. ANIMACIÓN DEL TÍTULO
+===================================== */
+
+.hero-title {
+
+  animation: entradaTitulo $animacion-titulo;
+
+}
+
+
+/* =====================================
+   7. TEXTO DEL HERO
+===================================== */
+
+.hero-text {
+
+  color: $color-texto-secundario;
+
+  line-height: 1.6;
+
+}
+
+
+/* =====================================
+   8. RESPONSIVE TABLET
+===================================== */
+
+@media screen and (max-width: $tablet) {
+
+  /* LOGO PRINCIPAL */
+
+  .header-logo__image {
+
+    max-width: 250px;
+
+  }
+
+  /* CONTENIDO */
+
+  .header-content {
+
+    padding: 15px;
+
+  }
+
+  /* SUBTÍTULO */
+
+  .header-subtitle {
+
+    font-size: 1rem;
+
+  }
+
+}
+
+
+/* =====================================
+   9. RESPONSIVE MÓVILES PEQUEÑOS
+===================================== */
+
+@media screen and (max-width: $mobile) {
+
+  /* LOGO PRINCIPAL */
+
+  .header-logo__image {
+
+    max-width: 200px;
+
+  }
+
+  /* CONTENIDO */
+
+  .header-content {
+
+    padding: 10px;
+
+  }
+
+  /* SUBTÍTULO */
+
+  .header-subtitle {
+
+    font-size: 0.95rem;
+
+    line-height: 1.5;
+
+  }
+
+}
+
+
+/* =====================================
+   10. ACCESIBILIDAD
+   MOVIMIENTO REDUCIDO
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .header-logo__image {
+
+    transition: none;
+
+  }
+
+  .hero-title {
+
+    animation: none;
+
+  }
+
+}
+
+
+/* =====================================
+   FIN DEL ARCHIVO _header.scss
+   FLOR DEL VALLE NATURAL ELEGANCE
+===================================== */

@@ -1,0 +1,462 @@
+/* =====================================
+   FLOR DEL VALLE NATURAL ELEGANCE
+   ARCHIVO: _nav.scss
+===================================== */
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+/* =====================================
+   1. NAVBAR PRINCIPAL
+===================================== */
+
+.navbar {
+
+  background-color: $color-navbar-bg !important;
+
+  border-bottom: 1px solid $color-borde-navbar;
+
+  padding: 10px 0;
+
+  min-height: 120px;
+
+  box-shadow: $sombra-navbar;
+
+}
+
+
+/* =====================================
+   2. CONTENEDOR NAVBAR
+===================================== */
+
+.navbar .container {
+
+  display: flex;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+
+}
+
+
+/* =====================================
+   3. MARCA Y LOGO
+===================================== */
+
+.navbar-brand {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 0;
+
+  margin: 0 auto 0 0;
+
+  text-decoration: none;
+
+}
+
+
+/* =====================================
+   4. LOGO NAVBAR
+===================================== */
+
+.navbar-logo {
+
+  width: $logo-desktop;
+
+  max-width: 100%;
+
+  height: auto;
+
+  display: block;
+
+  transition:
+    transform 0.3s ease,
+    filter 0.3s ease;
+
+}
+
+
+/* =====================================
+   5. HOVER LOGO
+===================================== */
+
+.navbar-brand:hover .navbar-logo {
+
+  transform: scale(1.05);
+
+  filter: brightness(1.05);
+
+}
+
+
+/* =====================================
+   6. MENÚ PRINCIPAL
+===================================== */
+
+.navbar-nav {
+
+  gap: 1rem;
+
+}
+
+
+/* =====================================
+   7. ENLACES DE NAVEGACIÓN
+===================================== */
+
+.nav-link {
+
+  color: $verde !important;
+
+  font-weight: 500;
+
+  font-size: 1rem;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1px;
+
+  padding: 10px 15px;
+
+  border-radius: 6px;
+
+  transition:
+    color 0.3s ease,
+    background-color 0.3s ease;
+
+
+  /* HOVER */
+
+  &:hover {
+
+    color: $dorado !important;
+
+    background-color: $color-nav-hover-bg;
+
+  }
+
+
+  /* ENLACE ACTIVO */
+
+  &.active {
+
+    color: $dorado !important;
+
+    background-color: $color-nav-hover-bg;
+
+    font-weight: 700;
+
+  }
+
+
+  /* ACCESIBILIDAD */
+
+  &:focus-visible {
+
+    outline: 2px solid $dorado;
+
+    outline-offset: 2px;
+
+  }
+
+}
+
+
+/* =====================================
+   8. BOTÓN HAMBURGUESA
+===================================== */
+
+.navbar-toggler {
+
+  border: 2px solid $color-verde-salvia;
+
+  border-radius: $radio-md;
+
+  padding: 8px;
+
+  background-color: $color-blanco;
+
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease;
+
+
+  /* HOVER */
+
+  &:hover {
+
+    background-color: #f8f5ed;
+
+    border-color: $dorado;
+
+  }
+
+
+  /* FOCUS */
+
+  &:focus-visible {
+
+    box-shadow: none;
+
+    outline: 2px solid $dorado;
+
+    outline-offset: 2px;
+
+  }
+
+}
+
+
+/* =====================================
+   9. ICONO HAMBURGUESA
+===================================== */
+
+.navbar-toggler-icon {
+
+  filter: brightness(0.5);
+
+}
+
+
+/* =====================================
+   10. NAVBAR COLLAPSE
+===================================== */
+
+.navbar-collapse {
+
+  justify-content: flex-end;
+
+}
+
+
+/* =====================================
+   11. ITEMS DE NAVEGACIÓN
+===================================== */
+
+.nav-item {
+
+  margin-left: 0;
+
+}
+
+
+/* =====================================
+   12. RESPONSIVE TABLET
+   MENÚ HAMBURGUESA
+===================================== */
+
+@media screen and (max-width: $navbar-breakpoint) {
+
+  /* NAVBAR */
+
+  .navbar {
+
+    min-height: auto;
+
+    padding: 10px;
+
+  }
+
+
+  /* CONTENEDOR */
+
+  .navbar .container {
+
+    justify-content: space-between;
+
+  }
+
+
+  /* MARCA */
+
+  .navbar-brand,
+  .navbar-brand.mx-auto {
+
+    margin: 0 !important;
+
+    padding: 0;
+
+  }
+
+
+  /* LOGO */
+
+  .navbar-logo {
+
+    width: $logo-tablet;
+
+    height: auto;
+
+  }
+
+
+  /* BOTÓN HAMBURGUESA */
+
+  .navbar-toggler {
+
+    flex-shrink: 0;
+
+  }
+
+
+  /* MENÚ DESPLEGABLE */
+
+  .navbar-collapse {
+
+    flex-basis: 100%;
+
+    text-align: center;
+
+    margin-top: 10px;
+
+    justify-content: center;
+
+  }
+
+
+  /* CONTENIDO DEL MENÚ */
+
+  .navbar-collapse .navbar-nav {
+
+    gap: 0;
+
+    text-align: center;
+
+    margin-left: 0;
+
+    padding: 15px;
+
+    background-color: $color-blanco;
+
+    border-radius: $radio-imagen;
+
+    box-shadow: $sombra-card;
+
+  }
+
+
+  /* ENLACES */
+
+  .nav-link {
+
+    margin: 4px 0;
+
+    padding: 12px;
+
+    border-bottom: 1px solid #f1f1f1;
+
+  }
+
+
+  /* ÚLTIMO ENLACE */
+
+  .navbar-nav .nav-item:last-child .nav-link {
+
+    border-bottom: none;
+
+  }
+
+}
+
+
+/* =====================================
+   13. RESPONSIVE MÓVIL
+===================================== */
+
+@media screen and (max-width: $tablet) {
+
+  /* LOGO */
+
+  .navbar-logo {
+
+    width: $logo-mobile;
+
+    height: auto;
+
+  }
+
+
+  /* ENLACES */
+
+  .nav-link {
+
+    font-size: 0.95rem;
+
+    padding: 12px;
+
+  }
+
+
+  /* ITEMS */
+
+  .nav-item {
+
+    margin-left: 0;
+
+    text-align: center;
+
+  }
+
+}
+
+
+/* =====================================
+   14. MÓVILES PEQUEÑOS
+===================================== */
+
+@media screen and (max-width: $mobile) {
+
+  /* LOGO */
+
+  .navbar-logo {
+
+    width: $logo-small;
+
+    height: auto;
+
+  }
+
+
+  /* ENLACES */
+
+  .nav-link {
+
+    font-size: 0.9rem;
+
+    letter-spacing: 0.5px;
+
+  }
+
+}
+
+
+/* =====================================
+   15. ACCESIBILIDAD
+   MOVIMIENTO REDUCIDO
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .navbar-logo,
+  .navbar-brand,
+  .nav-link,
+  .navbar-toggler {
+
+    transition: none;
+
+  }
+
+}
+
+
+/* =====================================
+   FIN DEL ARCHIVO _nav.scss
+   FLOR DEL VALLE NATURAL ELEGANCE
+===================================== */

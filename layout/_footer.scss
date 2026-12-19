@@ -1,0 +1,454 @@
+/* =====================================
+   FLOR DEL VALLE NATURAL ELEGANCE
+   ARCHIVO: _footer.scss
+===================================== */
+
+@use "../utilities/variables" as *;
+
+
+/* =====================================
+   1. COLORES ACCESIBLES
+===================================== */
+
+// Fondo claro
+$footer-fondo-accesible: #e7e6ef;
+
+// Verde oscuro para textos
+$footer-texto-accesible: #304a30;
+
+// Verde oscuro para hover
+$footer-hover-accesible: #39552d;
+
+
+/* =====================================
+   2. FOOTER GENERAL
+===================================== */
+
+footer {
+
+  text-align: center;
+
+  padding: 25px 20px;
+
+  background-color: $footer-fondo-accesible;
+
+  color: $footer-texto-accesible;
+
+  margin-top: $spacing-xl;
+
+}
+
+
+/* =====================================
+   3. FOOTER PRINCIPAL
+===================================== */
+
+.footer-simple {
+
+  text-align: center;
+
+  padding: 25px 20px;
+
+  background-color: $footer-fondo-accesible;
+
+  color: $footer-texto-accesible;
+
+  margin-top: $spacing-xl;
+
+
+  /* =====================================
+     TEXTOS DEL FOOTER
+  ===================================== */
+
+  p {
+
+    margin-bottom: 10px;
+
+    color: $footer-texto-accesible;
+
+    opacity: 1;
+
+    line-height: 1.6;
+
+  }
+
+
+  /* =====================================
+     ENLACES
+  ===================================== */
+
+  a {
+
+    color: $footer-texto-accesible;
+
+    text-decoration: none;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    transition:
+      color $transition-fast,
+      transform $transition-fast;
+
+
+    /* HOVER */
+
+    &:hover {
+
+      color: $footer-hover-accesible;
+
+      text-decoration: underline;
+
+      transform: translateY(-2px);
+
+    }
+
+
+    /* FOCUS ACCESIBLE */
+
+    &:focus-visible {
+
+      color: $footer-texto-accesible;
+
+      outline: 2px solid $footer-texto-accesible;
+
+      outline-offset: 3px;
+
+      border-radius: 4px;
+
+    }
+
+
+    /* BOTÓN PRESIONADO */
+
+    &:active {
+
+      transform: scale(0.98);
+
+    }
+
+  }
+
+
+  /* =====================================
+     ICONOS BOOTSTRAP
+  ===================================== */
+
+  .bi-instagram,
+  .bi-facebook,
+  .bi-whatsapp {
+
+    font-size: 1.3rem;
+
+    color: inherit;
+
+  }
+
+}
+
+
+/* =====================================
+   4. ENLACES DEL FOOTER
+===================================== */
+
+.footer-links {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 15px;
+
+  margin-top: 10px;
+
+
+  a {
+
+    color: $footer-texto-accesible;
+
+    text-decoration: none;
+
+    transition:
+      color $transition-fast,
+      transform $transition-fast;
+
+
+    &:hover {
+
+      color: $footer-hover-accesible;
+
+      text-decoration: underline;
+
+      transform: translateY(-2px);
+
+    }
+
+
+    &:focus-visible {
+
+      outline: 2px solid $footer-texto-accesible;
+
+      outline-offset: 3px;
+
+      border-radius: 4px;
+
+    }
+
+  }
+
+}
+
+
+/* =====================================
+   5. REDES SOCIALES
+===================================== */
+
+.footer-social {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 15px;
+
+  margin-top: 15px;
+
+
+  a {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 1.4rem;
+
+    color: $footer-texto-accesible;
+
+    text-decoration: none;
+
+    transition:
+      color $transition-fast,
+      transform $transition-fast;
+
+
+    /* HOVER */
+
+    &:hover {
+
+      color: $footer-hover-accesible;
+
+      transform: translateY(-3px);
+
+    }
+
+
+    /* FOCUS */
+
+    &:focus-visible {
+
+      outline: 2px solid $footer-texto-accesible;
+
+      outline-offset: 3px;
+
+      border-radius: 4px;
+
+    }
+
+  }
+
+}
+
+
+/* =====================================
+   6. ICONOS DE REDES SOCIALES
+===================================== */
+
+/* Iconos generales */
+
+.fa-whatsapp {
+  color: $color-whatsapp;
+}
+
+.fa-instagram {
+  color: $color-instagram;
+}
+
+.fa-facebook {
+  color: $color-facebook;
+}
+
+
+/* =====================================
+   ICONOS DENTRO DEL FOOTER
+===================================== */
+
+.footer-simple,
+.footer-social,
+.footer-links {
+
+  .fa-whatsapp,
+  .fa-instagram,
+  .fa-facebook,
+  .bi-instagram,
+  .bi-facebook,
+  .bi-whatsapp {
+
+    color: inherit;
+
+  }
+
+}
+
+
+/* =====================================
+   7. COPYRIGHT
+===================================== */
+
+.footer-copy {
+
+  margin-top: 15px;
+
+  font-size: 0.9rem;
+
+  color: $footer-texto-accesible;
+
+  opacity: 1;
+
+  line-height: 1.6;
+
+}
+
+
+/* =====================================
+   8. RESPONSIVE TABLET
+===================================== */
+
+@media screen and (max-width: $tablet) {
+
+  .footer-simple {
+
+    padding: 25px 20px;
+
+  }
+
+
+  .footer-links {
+
+    flex-direction: column;
+
+    gap: 10px;
+
+  }
+
+
+  .footer-social {
+
+    gap: 10px;
+
+  }
+
+
+  .footer-copy {
+
+    font-size: 0.9rem;
+
+  }
+
+}
+
+
+/* =====================================
+   9. RESPONSIVE MÓVILES PEQUEÑOS
+===================================== */
+
+@media screen and (max-width: $mobile) {
+
+  footer {
+
+    padding: 20px 15px;
+
+  }
+
+
+  .footer-simple {
+
+    padding: 20px 15px;
+
+  }
+
+
+  .footer-links {
+
+    gap: 8px;
+
+  }
+
+
+  .footer-social {
+
+    gap: 10px;
+
+  }
+
+
+  .footer-social a {
+
+    font-size: 1.2rem;
+
+  }
+
+
+  .footer-simple .bi-instagram,
+  .footer-simple .bi-facebook {
+
+    font-size: 1.2rem;
+
+  }
+
+
+  .footer-copy {
+
+    font-size: 0.8rem;
+
+    line-height: 1.5;
+
+  }
+
+}
+
+
+/* =====================================
+   10. ACCESIBILIDAD
+   MOVIMIENTO REDUCIDO
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .footer-simple a,
+  .footer-links a,
+  .footer-social a {
+
+    transition: none;
+
+  }
+
+}
+
+
+/* =====================================
+   FIN DEL ARCHIVO _footer.scss
+   FLOR DEL VALLE NATURAL ELEGANCE
+===================================== */
