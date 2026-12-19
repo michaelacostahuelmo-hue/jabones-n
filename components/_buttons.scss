@@ -1,0 +1,444 @@
+/* =====================================
+   FLOR DEL VALLE NATURAL ELEGANCE
+   ARCHIVO: _buttons.scss
+===================================== */
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+/* =====================================
+   1. BOTÓN PERSONALIZADO
+===================================== */
+
+.boton {
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  padding: 12px 20px;
+
+  background-color: #9a3d1b;
+
+  color: $color-blanco;
+
+  text-decoration: none;
+
+  border: none;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  transition:
+    background-color $transition-fast,
+    color $transition-fast,
+    transform $transition-fast;
+
+
+  /* HOVER */
+
+  &:hover {
+
+    background-color: #7a2f14;
+
+    color: $color-blanco;
+
+    transform: translateY(-2px);
+
+  }
+
+
+  /* FOCUS */
+
+  &:focus-visible {
+
+    outline: 2px solid $dorado;
+
+    outline-offset: 3px;
+
+  }
+
+
+  /* ACTIVE */
+
+  &:active {
+
+    transform: scale(0.97);
+
+  }
+
+
+  /* ICONOS */
+
+  i {
+
+    font-size: 22px;
+
+  }
+
+}
+
+
+/* =====================================
+   2. BOTONES BOOTSTRAP
+===================================== */
+
+.btn {
+
+  border-radius: $radio-md;
+
+  transition:
+    background-color $transition-fast,
+    border-color $transition-fast,
+    color $transition-fast,
+    transform $transition-fast;
+
+
+  /* FOCUS ACCESIBLE */
+
+  &:focus-visible {
+
+    outline: 2px solid $dorado;
+
+    outline-offset: 3px;
+
+    box-shadow: $sombra-focus;
+
+  }
+
+
+  /* ACTIVE */
+
+  &:active {
+
+    transform: scale(0.98);
+
+  }
+
+}
+
+
+/* =====================================
+   3. BOTÓN SUCCESS
+===================================== */
+
+.btn-success {
+
+  background-color: $color-boton-verde;
+
+  border-color: $color-boton-verde;
+
+  color: $color-blanco;
+
+
+  /* HOVER */
+
+  &:hover {
+
+    background-color: $color-boton-hover;
+
+    border-color: $color-boton-hover;
+
+    color: $color-blanco;
+
+    transform: translateY(-3px);
+
+  }
+
+
+  /* FOCUS */
+
+  &:focus-visible {
+
+    outline: 2px solid $dorado;
+
+    outline-offset: 3px;
+
+  }
+
+}
+
+
+/* =====================================
+   4. BOTÓN OUTLINE SUCCESS
+===================================== */
+
+.btn-outline-success {
+
+  color: $verde;
+
+  border-color: $verde;
+
+  background-color: transparent;
+
+
+  /* HOVER */
+
+  &:hover {
+
+    background-color: $verde;
+
+    border-color: $verde;
+
+    color: $color-blanco;
+
+    transform: translateY(-3px);
+
+  }
+
+
+  /* FOCUS */
+
+  &:focus-visible {
+
+    outline: 2px solid $dorado;
+
+    outline-offset: 3px;
+
+  }
+
+}
+
+
+/* =====================================
+   5. BASE PARA EXTEND
+===================================== */
+
+.boton-base {
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  padding: 12px 24px;
+
+  border: none;
+
+  border-radius: $radio-lg;
+
+  cursor: pointer;
+
+  text-decoration: none;
+
+  transition:
+    background-color $transition-fast,
+    color $transition-fast,
+    transform $transition-fast;
+
+
+  /* FOCUS */
+
+  &:focus-visible {
+
+    outline: 2px solid $dorado;
+
+    outline-offset: 3px;
+
+  }
+
+
+  /* ACTIVE */
+
+  &:active {
+
+    transform: scale(0.97);
+
+  }
+
+}
+
+
+/* =====================================
+   6. BOTÓN COMPRAR
+===================================== */
+
+.btn-comprar {
+
+  @extend .boton-base;
+
+  background-color: #45621b;
+
+  color: $color-blanco;
+
+
+  /* HOVER */
+
+  &:hover {
+
+    background-color: #344b14;
+
+    color: $color-blanco;
+
+    transform: translateY(-2px);
+
+  }
+
+}
+
+
+/* =====================================
+   7. BOTÓN CONTACTO
+===================================== */
+
+.btn-contacto {
+
+  @extend .boton-base;
+
+  background-color: #965000;
+
+  color: $color-blanco;
+
+
+  /* HOVER */
+
+  &:hover {
+
+    background-color: #743d00;
+
+    color: $color-blanco;
+
+    transform: translateY(-2px);
+
+  }
+
+}
+
+
+/* =====================================
+   8. BOTÓN WHATSAPP
+===================================== */
+
+.btn-whatsapp {
+
+  @extend .boton-base;
+
+  background-color: $color-whatsapp;
+
+  color: $color-blanco;
+
+
+  /* HOVER */
+
+  &:hover {
+
+    background-color: $color-whatsapp-hover;
+
+    color: $color-blanco;
+
+    transform: translateY(-2px);
+
+  }
+
+}
+
+
+/* =====================================
+   9. ICONOS DE BOTONES
+===================================== */
+
+.btn i {
+
+  margin-right: 6px;
+
+}
+
+
+/* =====================================
+   10. ACCESIBILIDAD GENERAL
+===================================== */
+
+.btn,
+.boton,
+.boton-base,
+.btn-comprar,
+.btn-contacto,
+.btn-whatsapp {
+
+  &:focus-visible {
+
+    outline: 2px solid $dorado;
+
+    outline-offset: 3px;
+
+  }
+
+}
+
+
+/* =====================================
+   11. BOTONES RESPONSIVE
+===================================== */
+
+@media screen and (max-width: $tablet) {
+
+  .btn,
+  .boton,
+  .boton-base,
+  .btn-comprar,
+  .btn-contacto,
+  .btn-whatsapp {
+
+    width: 100%;
+
+    max-width: 100%;
+
+  }
+
+}
+
+
+/* =====================================
+   12. MÓVILES PEQUEÑOS
+===================================== */
+
+@media screen and (max-width: $mobile) {
+
+  .boton,
+  .boton-base,
+  .btn-comprar,
+  .btn-contacto,
+  .btn-whatsapp {
+
+    padding: 10px 15px;
+
+    font-size: 0.95rem;
+
+  }
+
+}
+
+
+/* =====================================
+   13. MOVIMIENTO REDUCIDO
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .btn,
+  .boton,
+  .boton-base,
+  .btn-comprar,
+  .btn-contacto,
+  .btn-whatsapp {
+
+    transition: none;
+
+  }
+
+}
+
+
+/* =====================================
+   FIN DEL ARCHIVO _buttons.scss
+   FLOR DEL VALLE NATURAL ELEGANCE
+===================================== */

@@ -1,0 +1,387 @@
+/* =====================================
+   FLOR DEL VALLE NATURAL ELEGANCE
+   ARCHIVO: _cards.scss
+===================================== */
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+/* =====================================
+   1. TARJETAS BOOTSTRAP
+===================================== */
+
+.card {
+
+  @include card-base;
+
+  @include card-hover;
+
+  min-width: 0;
+
+  /* FOCO DENTRO DE LA TARJETA */
+
+  &:focus-within {
+
+    box-shadow: 0 0 15px rgba(
+      200,
+      169,
+      107,
+      0.4
+    );
+
+  }
+
+}
+
+
+/* =====================================
+   2. CUERPO DE LA TARJETA
+===================================== */
+
+.card-body {
+
+  padding: 20px;
+
+  text-align: center;
+
+}
+
+
+/* =====================================
+   3. TÍTULO DE TARJETA
+===================================== */
+
+.card-title {
+
+  color: $verde;
+
+  font-weight: 700;
+
+  margin-bottom: 12px;
+
+  line-height: 1.3;
+
+}
+
+
+/* =====================================
+   4. TEXTO DE TARJETA
+===================================== */
+
+.card-text {
+
+  color: $color-texto-secundario;
+
+  line-height: 1.6;
+
+  margin-bottom: 10px;
+
+}
+
+
+/* =====================================
+   5. IMÁGENES DE TARJETAS
+===================================== */
+
+.card-img-top {
+
+  display: block;
+
+  width: 100%;
+
+  max-width: 100%;
+
+  height: 220px;
+
+  object-fit: cover;
+
+  object-position: center;
+
+}
+
+
+/* =====================================
+   6. TARJETAS PERSONALIZADAS
+   PRODUCTOS DEL CATÁLOGO
+===================================== */
+
+.producto-card {
+
+  background-color: $color-blanco;
+
+  border-radius: $radio-imagen;
+
+  padding: 15px;
+
+  overflow: hidden;
+
+  width: 100%;
+
+  min-width: 0;
+
+  box-shadow: 0 2px 10px rgba(
+    0,
+    0,
+    0,
+    0.1
+  );
+
+  transition:
+    transform $transition-fast,
+    box-shadow $transition-fast;
+
+
+  /* EFECTO HOVER */
+
+  &:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 20px rgba(
+      0,
+      0,
+      0,
+      0.15
+    );
+
+  }
+
+
+  /* FOCO EN ELEMENTOS INTERIORES */
+
+  &:focus-within {
+
+    box-shadow: 0 0 0 3px rgba(
+      200,
+      169,
+      107,
+      0.4
+    );
+
+  }
+
+}
+
+
+/* =====================================
+   7. PRODUCTO INDIVIDUAL
+===================================== */
+
+.producto {
+
+  background-color: $color-blanco;
+
+  border: 1px solid $color-borde;
+
+  border-radius: $radio-lg;
+
+  padding: 15px;
+
+  width: 100%;
+
+  min-width: 0;
+
+  box-shadow: 0 2px 6px rgba(
+    0,
+    0,
+    0,
+    0.08
+  );
+
+}
+
+
+/* =====================================
+   8. CONTENEDOR DE TARJETAS
+===================================== */
+
+.cards-container {
+
+  @include flex-center(column, $spacing-md);
+
+  width: 100%;
+
+  max-width: 100%;
+
+}
+
+
+/* =====================================
+   9. TARJETAS DE ZONAS DE ENTREGA
+===================================== */
+
+.entrega-zonas {
+
+  .card {
+
+    height: 100%;
+
+  }
+
+}
+
+
+/* =====================================
+   10. TARJETAS DE SOBRE NOSOTROS
+===================================== */
+
+.sobre-valores {
+
+  .card {
+
+    height: 100%;
+
+  }
+
+}
+
+
+/* =====================================
+   11. RESPONSIVE TABLET
+===================================== */
+
+@media screen and (min-width: $tablet) {
+
+  .cards-container {
+
+    flex-direction: row;
+
+    flex-wrap: wrap;
+
+  }
+
+}
+
+
+/* =====================================
+   12. RESPONSIVE DESKTOP
+===================================== */
+
+@media screen and (min-width: $desktop) {
+
+  .cards-container {
+
+    justify-content: space-between;
+
+  }
+
+}
+
+
+/* =====================================
+   13. RESPONSIVE MÓVIL
+===================================== */
+
+@media screen and (max-width: $tablet) {
+
+  /* IMÁGENES */
+
+  .card-img-top {
+
+    height: 180px;
+
+  }
+
+  /* CUERPO DE TARJETAS */
+
+  .card-body {
+
+    padding: 15px;
+
+  }
+
+  /* TÍTULOS */
+
+  .card-title {
+
+    font-size: 1.2rem;
+
+  }
+
+  /* TEXTO */
+
+  .card-text {
+
+    font-size: 0.95rem;
+
+  }
+
+}
+
+
+/* =====================================
+   14. MÓVILES PEQUEÑOS
+===================================== */
+
+@media screen and (max-width: $mobile) {
+
+  /* IMÁGENES */
+
+  .card-img-top {
+
+    height: 160px;
+
+  }
+
+  /* TARJETAS DEL CATÁLOGO */
+
+  .producto-card {
+
+    padding: 12px;
+
+  }
+
+  /* TÍTULOS */
+
+  .card-title {
+
+    font-size: 1.1rem;
+
+  }
+
+  /* TEXTO */
+
+  .card-text {
+
+    font-size: 0.9rem;
+
+  }
+
+}
+
+
+/* =====================================
+   15. ACCESIBILIDAD
+===================================== */
+
+.card:focus-visible,
+.producto-card:focus-visible {
+
+  outline: 2px solid $dorado;
+
+  outline-offset: 3px;
+
+}
+
+
+/* =====================================
+   16. MOVIMIENTO REDUCIDO
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .card,
+  .producto-card {
+
+    transition: none;
+
+  }
+
+}
+
+
+/* =====================================
+   FIN DEL ARCHIVO _cards.scss
+   FLOR DEL VALLE NATURAL ELEGANCE
+===================================== */
