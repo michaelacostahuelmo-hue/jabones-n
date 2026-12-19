@@ -1,0 +1,535 @@
+/* =====================================
+   FLOR DEL VALLE NATURAL ELEGANCE
+   ARCHIVO: _mixins.scss
+===================================== */
+
+@use "variables" as *;
+
+
+/* =====================================
+   1. FLEXBOX CENTRADO
+===================================== */
+
+@mixin flex-center($direction: row, $gap: 0) {
+
+  display: flex;
+
+  flex-direction: $direction;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: $gap;
+
+}
+
+
+/* =====================================
+   2. FLEX ENTRE ELEMENTOS
+===================================== */
+
+@mixin flex-between($direction: row) {
+
+  display: flex;
+
+  flex-direction: $direction;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+
+/* =====================================
+   3. TRANSICIONES
+===================================== */
+
+@mixin transition($duration: 0.3s) {
+
+  transition: all $duration ease;
+
+}
+
+
+/* =====================================
+   4. SOMBRA BÁSICA
+===================================== */
+
+@mixin card-shadow {
+
+  box-shadow: $sombra;
+
+}
+
+
+/* =====================================
+   5. SOMBRA HOVER
+===================================== */
+
+@mixin card-shadow-hover {
+
+  box-shadow: 0 8px 24px rgba(
+    0,
+    0,
+    0,
+    0.15
+  );
+
+}
+
+
+/* =====================================
+   6. BOTÓN BASE
+===================================== */
+
+@mixin button-base {
+
+  border: none;
+
+  cursor: pointer;
+
+  border-radius: 8px;
+
+  transition: all 0.3s ease;
+
+}
+
+
+/* =====================================
+   7. IMAGEN RESPONSIVE
+===================================== */
+
+@mixin responsive-image {
+
+  width: 100%;
+
+  max-width: 100%;
+
+  height: auto;
+
+  display: block;
+
+}
+
+
+/* =====================================
+   8. GRID RESPONSIVE
+===================================== */
+
+@mixin grid-columns($columns, $gap: 20px) {
+
+  display: grid;
+
+  grid-template-columns: repeat(
+    $columns,
+    minmax(0, 1fr)
+  );
+
+  gap: $gap;
+
+}
+
+
+/* =====================================
+   9. CENTRADO FLEX
+===================================== */
+
+@mixin absolute-center {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+}
+
+
+/* =====================================
+   10. TEXTO TRUNCADO
+===================================== */
+
+@mixin text-ellipsis {
+
+  overflow: hidden;
+
+  white-space: nowrap;
+
+  text-overflow: ellipsis;
+
+}
+
+
+/* =====================================
+   11. BORDES REDONDEADOS
+===================================== */
+
+@mixin rounded($radius: 10px) {
+
+  border-radius: $radius;
+
+}
+
+
+/* =====================================
+   12. RESPONSIVE GENERAL
+===================================== */
+
+@mixin responsive($breakpoint) {
+
+  @media screen and (max-width: $breakpoint) {
+
+    @content;
+
+  }
+
+}
+
+
+/* =====================================
+   13. TABLET
+===================================== */
+
+@mixin tablet {
+
+  @media screen and (max-width: 768px) {
+
+    @content;
+
+  }
+
+}
+
+
+/* =====================================
+   14. MÓVIL
+===================================== */
+
+@mixin mobile {
+
+  @media screen and (max-width: 480px) {
+
+    @content;
+
+  }
+
+}
+
+
+/* =====================================
+   15. MENÚ HAMBURGUESA
+===================================== */
+
+@mixin navbar-mobile {
+
+  @media screen and (max-width: 991.98px) {
+
+    @content;
+
+  }
+
+}
+
+
+/* =====================================
+   16. DESKTOP
+===================================== */
+
+@mixin desktop {
+
+  @media screen and (min-width: 1024px) {
+
+    @content;
+
+  }
+
+}
+
+
+/* =====================================
+   17. ANIMACIÓN HOVER
+===================================== */
+
+@mixin hover-lift($distance: -5px) {
+
+  transition: transform 0.3s ease;
+
+  &:hover {
+
+    transform: translateY($distance);
+
+  }
+
+}
+
+
+/* =====================================
+   18. ESTILO BASE DE TARJETAS
+===================================== */
+
+@mixin card-base {
+
+  background: rgba(
+    255,
+    255,
+    255,
+    0.95
+  );
+
+  border: 1px solid rgba(
+    212,
+    175,
+    55,
+    0.2
+  );
+
+  border-radius: 15px;
+
+  overflow: hidden;
+
+  width: 100%;
+
+  min-width: 0;
+
+  @include card-shadow;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+
+}
+
+
+/* =====================================
+   19. HOVER DE TARJETAS
+===================================== */
+
+@mixin card-hover {
+
+  &:hover {
+
+    transform: translateY(-5px);
+
+    @include card-shadow-hover;
+
+    border-color: rgba(
+      212,
+      175,
+      55,
+      0.5
+    );
+
+  }
+
+}
+
+
+/* =====================================
+   20. ESTILO DE IMÁGENES
+===================================== */
+
+@mixin image-style {
+
+  @include responsive-image;
+
+  border-radius: 12px;
+
+  box-shadow: 0 5px 15px rgba(
+    0,
+    0,
+    0,
+    0.15
+  );
+
+}
+
+
+/* =====================================
+   21. ESTILO DE BOTONES VERDES
+===================================== */
+
+@mixin button-success {
+
+  background-color: $verde;
+
+  border-color: $verde;
+
+  color: $blanco;
+
+  border-radius: 8px;
+
+  transition: all 0.3s ease;
+
+  &:hover {
+
+    background-color: $verde-oscuro;
+
+    border-color: $verde-oscuro;
+
+    transform: translateY(-3px);
+
+  }
+
+}
+
+
+/* =====================================
+   22. EFECTO FOCUS
+===================================== */
+
+@mixin focus-style {
+
+  &:focus-visible {
+
+    outline: 2px solid $dorado;
+
+    outline-offset: 2px;
+
+  }
+
+}
+
+
+/* =====================================
+   23. GRID DE PRODUCTOS
+===================================== */
+
+@mixin productos-grid {
+
+  display: grid;
+
+  grid-template-columns: 1fr;
+
+  gap: 20px;
+
+  /* TABLET */
+
+  @media screen and (min-width: 768px) {
+
+    grid-template-columns: repeat(
+      2,
+      minmax(0, 1fr)
+    );
+
+  }
+
+  /* DESKTOP */
+
+  @media screen and (min-width: 1024px) {
+
+    grid-template-columns: repeat(
+      3,
+      minmax(0, 1fr)
+    );
+
+  }
+
+}
+
+
+/* =====================================
+   24. LOGO RESPONSIVE
+===================================== */
+
+@mixin logo-responsive {
+
+  width: 220px;
+
+  max-width: 100%;
+
+  height: auto;
+
+  display: block;
+
+  transition: transform 0.3s ease;
+
+  /* TABLET */
+
+  @media screen and (max-width: 991.98px) {
+
+    width: 180px;
+
+  }
+
+  /* MÓVIL */
+
+  @media screen and (max-width: 768px) {
+
+    width: 150px;
+
+  }
+
+  /* MÓVIL PEQUEÑO */
+
+  @media screen and (max-width: 480px) {
+
+    width: 130px;
+
+  }
+
+}
+
+
+/* =====================================
+   25. CARRUSEL RESPONSIVE
+===================================== */
+
+@mixin carousel-responsive {
+
+  display: block;
+
+  width: 100%;
+
+  height: 350px;
+
+  object-fit: cover;
+
+  object-position: center;
+
+  border-radius: 15px;
+
+  /* TABLET */
+
+  @media screen and (max-width: 768px) {
+
+    height: 300px;
+
+  }
+
+  /* MÓVIL */
+
+  @media screen and (max-width: 580px) {
+
+    height: 230px;
+
+  }
+
+}
+
+
+/* =====================================
+   26. FOCUS VISIBLE
+   ACCESIBILIDAD
+===================================== */
+
+@mixin focus-visible {
+
+  outline: 2px solid $dorado;
+
+  outline-offset: 2px;
+
+}
+
+
+/* =====================================
+   27. TRANSICIÓN SUAVE
+===================================== */
+
+@mixin suavizar($propiedades: all) {
+
+  transition: $propiedades 0.3s ease;
+
+}
