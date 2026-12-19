@@ -1,0 +1,73 @@
+/* =====================================
+   FLOR DEL VALLE NATURAL ELEGANCE
+   ARCHIVO PRINCIPAL SCSS
+===================================== */
+
+
+/* =====================================
+   1. UTILIDADES
+===================================== */
+
+@use "utilities/variables";
+@use "utilities/mixins";
+
+
+/* =====================================
+   2. ESTILOS BASE
+===================================== */
+
+@use "base/reset";
+@use "base/animaciones";
+@use "base/base";
+@use "base/tipografia";
+
+
+/* =====================================
+   3. ESTRUCTURA Y NAVEGACIÓN
+===================================== */
+
+@use "layout/header";
+@use "layout/nav";
+
+
+/* =====================================
+   4. ESTILOS DE LAS PÁGINAS
+===================================== */
+
+@use "pages/index";
+@use "pages/sobre-nosotros";
+@use "pages/menu";
+@use "pages/entregas";
+
+
+/* =====================================
+   5. COMPONENTES
+===================================== */
+
+@use "components/carousel";
+@use "components/cards";
+@use "components/buttons";
+@use "components/forms";
+@use "components/carrito";
+
+
+/* =====================================
+   6. FOOTER Y WHATSAPP
+===================================== */
+
+@use "layout/footer";
+@use "components/whatsapp";
+
+
+/* =====================================
+   7. DISEÑO RESPONSIVE
+===================================== */
+
+@use "layout/responsive";
+
+
+/* =====================================
+   8. UTILIDADES GENERALES
+===================================== */
+
+@use "base/utilidades";
