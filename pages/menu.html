@@ -1,0 +1,1526 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Descubre el catálogo de jabones artesanales Flor del Valle. Encontrá opciones de carbón activado, avena y miel, caléndula, aloe vera, café exfoliante y lavanda para el cuidado natural de tu piel.">
+
+    <title>Jabones Artesanales Flor del Valle - Menú</title>
+
+    <!-- BOOTSTRAP CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- FUENTES -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Ephesis&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS PRINCIPAL -->
+    <link rel="stylesheet"
+          href="../css/style.css">
+
+    <!-- AOS ANIMACIONES -->
+    <link
+        href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+        rel="stylesheet">
+
+    <!-- BOOTSTRAP ICONS -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================================= -->
+    <!-- HEADER Y NAVEGACIÓN -->
+    <!-- ================================= -->
+
+    <header>
+
+        <nav class="navbar navbar-expand-lg navbar-light navbar-flor">
+
+            <div class="container">
+
+                <!-- LOGO -->
+                <a class="navbar-brand"
+                   href="../index.html">
+
+                    <img
+                        src="../assets/logo2.png"
+                        alt="Flor del Valle Natural Elegance"
+                        class="navbar-logo">
+
+                </a>
+
+                <!-- BOTÓN MENÚ MÓVIL -->
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal"
+                    aria-expanded="false"
+                    aria-label="Abrir menú de navegación">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div
+                    class="collapse navbar-collapse"
+                    id="menuPrincipal">
+
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="../index.html">
+                                Inicio
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="./sobre-nosotros.html">
+                                Sobre Nosotros
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active"
+                               aria-current="page"
+                               href="./menu.html">
+                                Menú
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="./lugares-de-entrega.html">
+                                Lugares de Entrega
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="./contacto.html">
+                                Contacto
+                            </a>
+                        </li>
+
+                    </ul>
+
+                    <!-- BOTÓN CARRITO -->
+                    <div
+                        class="d-flex justify-content-center ms-lg-3 mt-3 mt-lg-0">
+
+                        <button
+                            type="button"
+                            class="btn btn-light position-relative"
+                            onclick="mostrarCarrito()">
+
+                            🛒 Carrito
+
+                            <span
+                                id="contador-carrito"
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                0
+                            </span>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================================= -->
+    <!-- CONTENIDO PRINCIPAL -->
+    <!-- ================================= -->
+
+    <main class="menu-grid">
+
+        <!-- INTRODUCCIÓN -->
+        <section
+            class="menu-intro container text-center my-5"
+            data-aos="fade-down">
+
+            <h1>Nuestro Menú de Jabones Artesanales</h1>
+
+            <p>
+                En Flor del Valle elaboramos jabones artesanales
+                con ingredientes naturales, pensados para distintos
+                tipos de piel y necesidades.
+
+                Cada producto está hecho a mano con dedicación
+                y cuidado.
+            </p>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- CATÁLOGO DE JABONES -->
+        <!-- ================================= -->
+
+        <section class="container my-5">
+
+            <div class="row g-4">
+
+
+                <!-- PRODUCTO 1: CARBÓN ACTIVADO -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card h-100"
+                         data-aos="zoom-in">
+
+                        <img
+                            src="../assets/jabon-carbon-activado.jpg"
+                            class="card-img-top"
+                            alt="Jabón artesanal de carbón activado para limpieza profunda de la piel"
+                            loading="lazy">
+
+                        <div class="card-body">
+
+                            <h3>Carbón Activado</h3>
+
+                            <p>
+                                Ideal para piel grasa o con
+                                tendencia al acné.
+                                Limpieza profunda y desintoxicante.
+                            </p>
+
+                            <h4 class="text-success">$250</h4>
+
+                            <label
+                                for="cantidad-carbon"
+                                class="form-label">
+                                Cantidad
+                            </label>
+
+                            <input
+                                type="number"
+                                min="1"
+                                max="999"
+                                step="1"
+                                value="1"
+                                id="cantidad-carbon"
+                                class="form-control mb-3">
+
+                            <button
+                                type="button"
+                                class="btn btn-success w-100 mb-2"
+                                onclick="agregarCarrito('Carbón Activado',250,'cantidad-carbon')">
+                                Agregar al carrito
+                            </button>
+
+                            <button
+                                type="button"
+                                class="btn btn-outline-success w-100"
+                                onclick="comprarAhora('Carbón Activado',250,'cantidad-carbon')">
+                                Comprar ahora
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCTO 2: AVENA Y MIEL -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card h-100"
+                         data-aos="zoom-in"
+                         data-aos-delay="100">
+
+                        <img
+                            src="../assets/jabon-de-avenaymiel.jpg"
+                            class="card-img-top"
+                            alt="Jabón artesanal de avena y miel para hidratar y suavizar la piel"
+                            loading="lazy">
+
+                        <div class="card-body">
+
+                            <h3>Avena y Miel</h3>
+
+                            <p>
+                                Suavidad extrema para pieles
+                                sensibles, irritadas o secas.
+                            </p>
+
+                            <h4 class="text-success">$280</h4>
+
+                            <label
+                                for="cantidad-avena"
+                                class="form-label">
+                                Cantidad
+                            </label>
+
+                            <input
+                                type="number"
+                                min="1"
+                                max="999"
+                                step="1"
+                                value="1"
+                                id="cantidad-avena"
+                                class="form-control mb-3">
+
+                            <button
+                                type="button"
+                                class="btn btn-success w-100 mb-2"
+                                onclick="agregarCarrito('Avena y Miel',280,'cantidad-avena')">
+                                Agregar al carrito
+                            </button>
+
+                            <button
+                                type="button"
+                                class="btn btn-outline-success w-100"
+                                onclick="comprarAhora('Avena y Miel',280,'cantidad-avena')">
+                                Comprar ahora
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCTO 3: CALÉNDULA -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card h-100"
+                         data-aos="zoom-in"
+                         data-aos-delay="200">
+
+                        <img
+                            src="../assets/jabon-calendula.webp"
+                            class="card-img-top"
+                            alt="Jabón artesanal de caléndula para pieles sensibles y delicadas"
+                            loading="lazy">
+
+                        <div class="card-body">
+
+                            <h3>Caléndula</h3>
+
+                            <p>
+                                Regenera, hidrata y calma la piel.
+                                Recomendado para pieles delicadas.
+                            </p>
+
+                            <h4 class="text-success">$300</h4>
+
+                            <label
+                                for="cantidad-calendula"
+                                class="form-label">
+                                Cantidad
+                            </label>
+
+                            <input
+                                type="number"
+                                min="1"
+                                max="999"
+                                step="1"
+                                value="1"
+                                id="cantidad-calendula"
+                                class="form-control mb-3">
+
+                            <button
+                                type="button"
+                                class="btn btn-success w-100 mb-2"
+                                onclick="agregarCarrito('Caléndula',300,'cantidad-calendula')">
+                                Agregar al carrito
+                            </button>
+
+                            <button
+                                type="button"
+                                class="btn btn-outline-success w-100"
+                                onclick="comprarAhora('Caléndula',300,'cantidad-calendula')">
+                                Comprar ahora
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCTO 4: CAFÉ EXFOLIANTE -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card h-100"
+                         data-aos="zoom-in"
+                         data-aos-delay="300">
+
+                        <img
+                            src="../assets/jabon-cafe-exfoliante.jpg"
+                            class="card-img-top"
+                            alt="Jabón artesanal exfoliante de café para el cuidado de la piel"
+                            loading="lazy">
+
+                        <div class="card-body">
+
+                            <h3>Café Exfoliante</h3>
+
+                            <p>
+                                Estimula la circulación y elimina
+                                células muertas.
+                                Exfoliación natural.
+                            </p>
+
+                            <h4 class="text-success">$270</h4>
+
+                            <label
+                                for="cantidad-cafe"
+                                class="form-label">
+                                Cantidad
+                            </label>
+
+                            <input
+                                type="number"
+                                min="1"
+                                max="999"
+                                step="1"
+                                value="1"
+                                id="cantidad-cafe"
+                                class="form-control mb-3">
+
+                            <button
+                                type="button"
+                                class="btn btn-success w-100 mb-2"
+                                onclick="agregarCarrito('Café Exfoliante',270,'cantidad-cafe')">
+                                Agregar al carrito
+                            </button>
+
+                            <button
+                                type="button"
+                                class="btn btn-outline-success w-100"
+                                onclick="comprarAhora('Café Exfoliante',270,'cantidad-cafe')">
+                                Comprar ahora
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCTO 5: ALOE VERA -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card h-100"
+                         data-aos="zoom-in"
+                         data-aos-delay="400">
+
+                        <img
+                            src="../assets/jabon-aloe-vera.jpg"
+                            class="card-img-top"
+                            alt="Jabón artesanal de aloe vera para hidratar y regenerar la piel"
+                            loading="lazy">
+
+                        <div class="card-body">
+
+                            <h3>Aloe Vera</h3>
+
+                            <p>
+                                Hidratación profunda y frescura.
+                                Excelente para piel irritada.
+                            </p>
+
+                            <h4 class="text-success">$290</h4>
+
+                            <label
+                                for="cantidad-aloe"
+                                class="form-label">
+                                Cantidad
+                            </label>
+
+                            <input
+                                type="number"
+                                min="1"
+                                max="999"
+                                step="1"
+                                value="1"
+                                id="cantidad-aloe"
+                                class="form-control mb-3">
+
+                            <button
+                                type="button"
+                                class="btn btn-success w-100 mb-2"
+                                onclick="agregarCarrito('Aloe Vera',290,'cantidad-aloe')">
+                                Agregar al carrito
+                            </button>
+
+                            <button
+                                type="button"
+                                class="btn btn-outline-success w-100"
+                                onclick="comprarAhora('Aloe Vera',290,'cantidad-aloe')">
+                                Comprar ahora
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCTO 6: LAVANDA -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card h-100"
+                         data-aos="zoom-in"
+                         data-aos-delay="500">
+
+                        <img
+                            src="../assets/jabon-lavanda.jpg"
+                            class="card-img-top"
+                            alt="Jabón artesanal de lavanda con aroma relajante para el cuidado diario de la piel"
+                            loading="lazy">
+
+                        <div class="card-body">
+
+                            <h3>Lavanda</h3>
+
+                            <p>
+                                Aroma relajante y cuidado
+                                diario para la piel.
+                            </p>
+
+                            <h4 class="text-success">$260</h4>
+
+                            <label
+                                for="cantidad-lavanda"
+                                class="form-label">
+                                Cantidad
+                            </label>
+
+                            <input
+                                type="number"
+                                min="1"
+                                max="999"
+                                step="1"
+                                value="1"
+                                id="cantidad-lavanda"
+                                class="form-control mb-3">
+
+                            <button
+                                type="button"
+                                class="btn btn-success w-100 mb-2"
+                                onclick="agregarCarrito('Lavanda',260,'cantidad-lavanda')">
+                                Agregar al carrito
+                            </button>
+
+                            <button
+                                type="button"
+                                class="btn btn-outline-success w-100"
+                                onclick="comprarAhora('Lavanda',260,'cantidad-lavanda')">
+                                Comprar ahora
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================================= -->
+    <!-- FOOTER -->
+    <!-- ================================= -->
+
+    <footer class="footer-simple">
+
+        <div
+            class="d-flex justify-content-center align-items-center flex-wrap gap-3">
+
+            <p class="mb-0">
+                &copy; 2027 Flor del Valle - Jabones Artesanales.
+                Todos los derechos reservados.
+            </p>
+
+            <a
+                href="https://www.instagram.com/florvalle_natural/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-decoration-none"
+                aria-label="Instagram de Flor del Valle">
+
+                <i class="bi bi-instagram fs-5"></i>
+
+            </a>
+
+            <a
+                href="https://facebook.com/profile.php?id=100090033888517"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-decoration-none"
+                aria-label="Facebook de Flor del Valle">
+
+                <i class="bi bi-facebook fs-5"></i>
+
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================================= -->
+    <!-- MODAL DEL CARRITO -->
+    <!-- ================================= -->
+
+    <div
+        class="modal fade"
+        id="modalCarrito"
+        tabindex="-1"
+        aria-labelledby="tituloCarrito"
+        aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5
+                        class="modal-title"
+                        id="tituloCarrito">
+
+                        🛒 Mi Carrito
+
+                    </h5>
+
+                    <button
+                        type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Cerrar carrito">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <!-- PRODUCTOS SELECCIONADOS -->
+                    <ul
+                        id="lista-carrito"
+                        class="list-group mb-3">
+                    </ul>
+
+                    <!-- TOTAL -->
+                    <h4 class="text-success">
+
+                        Total: $
+                        <span id="total-carrito">0</span>
+                        UYU
+
+                    </h4>
+
+                    <!-- VACIAR CARRITO -->
+                    <button
+                        type="button"
+                        id="btn-vaciar-carrito"
+                        class="btn btn-outline-danger w-100 mb-3"
+                        onclick="vaciarCarrito()">
+
+                        🗑️ Vaciar carrito
+
+                    </button>
+
+                    <hr>
+
+                    <!-- MÉTODOS DE PAGO -->
+                    <h5>Método de Pago</h5>
+
+                    <label
+                        for="metodoPago"
+                        class="form-label">
+
+                        Seleccioná cómo querés pagar
+
+                    </label>
+
+                    <select
+                        id="metodoPago"
+                        class="form-select mb-3"
+                        onchange="mostrarPago()">
+
+                        <option value="">
+                            Seleccione un método
+                        </option>
+
+                        <option value="Efectivo">
+                            Efectivo
+                        </option>
+
+                        <option value="Transferencia">
+                            Transferencia Bancaria
+                        </option>
+
+                        <option value="Debito">
+                            Tarjeta de Débito
+                        </option>
+
+                        <option value="Credito">
+                            Tarjeta de Crédito
+                        </option>
+
+                        <option value="MercadoPago">
+                            Mercado Pago
+                        </option>
+
+                    </select>
+
+                    <!-- INFORMACIÓN DEL PAGO -->
+                    <div
+                        id="infoPago"
+                        class="alert alert-light border d-none"
+                        aria-live="polite">
+                    </div>
+
+                    <!-- FINALIZAR COMPRA -->
+                    <button
+                        type="button"
+                        id="btn-finalizar-compra"
+                        class="btn btn-success w-100"
+                        onclick="finalizarCompra()">
+
+                        Finalizar Compra
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <!-- ================================= -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <!-- ================================= -->
+    <!-- AOS ANIMACIONES -->
+    <!-- ================================= -->
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+
+    <!-- ================================= -->
+    <!-- JAVASCRIPT DEL CARRITO -->
+    <!-- ================================= -->
+
+    <script>
+
+        // ==================================
+        // ANIMACIONES AOS
+        // ==================================
+
+        if (typeof AOS !== "undefined") {
+
+            AOS.init({
+                duration: 900,
+                once: true
+            });
+
+        }
+
+
+        // ==================================
+        // CONFIGURACIÓN
+        // ==================================
+
+        const CLAVE_CARRITO = "carritoFlorDelValleV2";
+
+        const LINK_MERCADO_PAGO =
+            "https://link.mercadopago.com.uy/flordelvalle";
+
+        const LINK_PAYPAL =
+            "https://www.paypal.com";
+
+        const PRECIOS = {
+
+            "Carbón Activado": 250,
+
+            "Avena y Miel": 280,
+
+            "Caléndula": 300,
+
+            "Café Exfoliante": 270,
+
+            "Aloe Vera": 290,
+
+            "Lavanda": 260
+
+        };
+
+        let carrito = [];
+
+
+        // ==================================
+        // RECUPERAR CARRITO
+        // ==================================
+
+        try {
+
+            const guardado = JSON.parse(
+                localStorage.getItem(CLAVE_CARRITO)
+            );
+
+            if (Array.isArray(guardado)) {
+
+                carrito = guardado
+
+                    .filter(item =>
+
+                        item &&
+
+                        Object.prototype.hasOwnProperty.call(
+                            PRECIOS,
+                            item.nombre
+                        ) &&
+
+                        Number.isSafeInteger(item.cantidad) &&
+
+                        item.cantidad >= 1 &&
+
+                        item.cantidad <= 999
+
+                    )
+
+                    .map(item => ({
+
+                        nombre: item.nombre,
+
+                        precio: PRECIOS[item.nombre],
+
+                        cantidad: item.cantidad
+
+                    }));
+
+            }
+
+        } catch (error) {
+
+            carrito = [];
+
+        }
+
+
+        // ==================================
+        // VALIDAR CANTIDAD
+        // ==================================
+
+        function obtenerCantidad(inputId) {
+
+            const input =
+                document.getElementById(inputId);
+
+            if (!input) {
+
+                return null;
+
+            }
+
+            const cantidad = Number(input.value);
+
+            if (
+
+                !Number.isSafeInteger(cantidad) ||
+
+                cantidad < 1 ||
+
+                cantidad > 999
+
+            ) {
+
+                alert(
+                    "Ingresá una cantidad válida entre 1 y 999."
+                );
+
+                input.value = 1;
+
+                return null;
+
+            }
+
+            return cantidad;
+
+        }
+
+
+        // ==================================
+        // CALCULAR TOTAL
+        // ==================================
+
+        function calcularTotal() {
+
+            return carrito.reduce(
+
+                (total, item) =>
+
+                    total + item.precio * item.cantidad,
+
+                0
+
+            );
+
+        }
+
+
+        // ==================================
+        // AGREGAR AL CARRITO
+        // ==================================
+
+        function agregarCarrito(nombre, precio, inputId) {
+
+            const cantidad =
+                obtenerCantidad(inputId);
+
+            if (cantidad === null) {
+
+                return false;
+
+            }
+
+            if (
+
+                !Object.prototype.hasOwnProperty.call(
+                    PRECIOS,
+                    nombre
+                ) ||
+
+                PRECIOS[nombre] !== precio
+
+            ) {
+
+                alert("Producto no válido.");
+
+                return false;
+
+            }
+
+            const existente = carrito.find(
+
+                item => item.nombre === nombre
+
+            );
+
+            if (existente) {
+
+                if (
+                    existente.cantidad + cantidad > 999
+                ) {
+
+                    alert(
+                        "La cantidad máxima es 999."
+                    );
+
+                    return false;
+
+                }
+
+                existente.cantidad += cantidad;
+
+            } else {
+
+                carrito.push({
+
+                    nombre: nombre,
+
+                    precio: precio,
+
+                    cantidad: cantidad
+
+                });
+
+            }
+
+            actualizarCarrito();
+
+            return true;
+
+        }
+
+
+        // ==================================
+        // COMPRAR AHORA
+        // SOLO EL PRODUCTO SELECCIONADO
+        // ==================================
+
+        function comprarAhora(nombre, precio, inputId) {
+
+            const cantidad =
+                obtenerCantidad(inputId);
+
+            if (cantidad === null) {
+
+                return;
+
+            }
+
+            if (
+
+                !Object.prototype.hasOwnProperty.call(
+                    PRECIOS,
+                    nombre
+                ) ||
+
+                PRECIOS[nombre] !== precio
+
+            ) {
+
+                alert("Producto no válido.");
+
+                return;
+
+            }
+
+            // REEMPLAZAR CARRITO
+            carrito = [{
+
+                nombre: nombre,
+
+                precio: precio,
+
+                cantidad: cantidad
+
+            }];
+
+            // REINICIAR MÉTODO DE PAGO
+            document.getElementById(
+                "metodoPago"
+            ).value = "";
+
+            actualizarCarrito();
+
+            mostrarCarrito();
+
+        }
+
+
+        // ==================================
+        // ACTUALIZAR CARRITO
+        // ==================================
+
+        function actualizarCarrito() {
+
+            const lista =
+                document.getElementById(
+                    "lista-carrito"
+                );
+
+            lista.innerHTML = "";
+
+            let contador = 0;
+
+
+            // CARRITO VACÍO
+            if (carrito.length === 0) {
+
+                const mensaje =
+                    document.createElement("li");
+
+                mensaje.className =
+                    "list-group-item text-center";
+
+                mensaje.textContent =
+                    "Tu carrito está vacío.";
+
+                lista.appendChild(mensaje);
+
+            }
+
+
+            // MOSTRAR PRODUCTOS
+            carrito.forEach((item, index) => {
+
+                const subtotal =
+                    item.precio * item.cantidad;
+
+                contador += item.cantidad;
+
+                const li =
+                    document.createElement("li");
+
+                li.className =
+                    "list-group-item";
+
+
+                // NOMBRE
+                const nombre =
+                    document.createElement("strong");
+
+                nombre.textContent =
+                    item.nombre;
+
+
+                // PRECIO Y CANTIDAD
+                const detalle =
+                    document.createElement("div");
+
+                detalle.textContent =
+                    `Precio: $${item.precio} | Cantidad: ${item.cantidad}`;
+
+
+                // SUBTOTAL
+                const subtotalElemento =
+                    document.createElement("div");
+
+                subtotalElemento.className =
+                    "text-success fw-bold mt-1";
+
+                subtotalElemento.textContent =
+                    `Subtotal: $${subtotal}`;
+
+
+                // BOTÓN ELIMINAR
+                const boton =
+                    document.createElement("button");
+
+                boton.type = "button";
+
+                boton.className =
+                    "btn btn-sm btn-outline-danger mt-2";
+
+                boton.textContent =
+                    "Eliminar producto";
+
+                boton.addEventListener(
+                    "click",
+                    () => {
+
+                        eliminarProducto(index);
+
+                    }
+                );
+
+
+                li.appendChild(nombre);
+
+                li.appendChild(detalle);
+
+                li.appendChild(subtotalElemento);
+
+                li.appendChild(boton);
+
+                lista.appendChild(li);
+
+            });
+
+
+            // TOTAL
+            document.getElementById(
+                "total-carrito"
+            ).textContent = calcularTotal();
+
+
+            // CONTADOR
+            document.getElementById(
+                "contador-carrito"
+            ).textContent = contador;
+
+
+            // BOTÓN VACIAR
+            document.getElementById(
+                "btn-vaciar-carrito"
+            ).disabled = carrito.length === 0;
+
+
+            // BOTÓN FINALIZAR
+            document.getElementById(
+                "btn-finalizar-compra"
+            ).disabled = carrito.length === 0;
+
+
+            // GUARDAR CARRITO
+            localStorage.setItem(
+
+                CLAVE_CARRITO,
+
+                JSON.stringify(carrito)
+
+            );
+
+
+            mostrarPago();
+
+        }
+
+
+        // ==================================
+        // ELIMINAR PRODUCTO
+        // ==================================
+
+        function eliminarProducto(index) {
+
+            carrito.splice(index, 1);
+
+            actualizarCarrito();
+
+        }
+
+
+        // ==================================
+        // VACIAR CARRITO
+        // ==================================
+
+        function vaciarCarrito() {
+
+            if (carrito.length === 0) {
+
+                return;
+
+            }
+
+            const confirmar = confirm(
+
+                "¿Querés vaciar todo el carrito?"
+
+            );
+
+            if (!confirmar) {
+
+                return;
+
+            }
+
+            carrito = [];
+
+            document.getElementById(
+                "metodoPago"
+            ).value = "";
+
+            actualizarCarrito();
+
+        }
+
+
+        // ==================================
+        // MOSTRAR CARRITO
+        // ==================================
+
+        function mostrarCarrito() {
+
+            const elemento =
+                document.getElementById(
+                    "modalCarrito"
+                );
+
+            const modal =
+                bootstrap.Modal.getOrCreateInstance(
+                    elemento
+                );
+
+            modal.show();
+
+        }
+
+
+        // ==================================
+        // MOSTRAR MÉTODO DE PAGO
+        // ==================================
+
+        function mostrarPago() {
+
+            const metodo =
+                document.getElementById(
+                    "metodoPago"
+                ).value;
+
+            const total =
+                calcularTotal();
+
+            const info =
+                document.getElementById(
+                    "infoPago"
+                );
+
+            info.textContent = "";
+
+            if (!metodo || total === 0) {
+
+                info.classList.add("d-none");
+
+                return;
+
+            }
+
+            info.classList.remove("d-none");
+
+
+            // MOSTRAR TOTAL
+            const titulo =
+                document.createElement("strong");
+
+            titulo.textContent =
+                `Total de tu compra: $${total} UYU`;
+
+            info.appendChild(titulo);
+
+            info.appendChild(
+                document.createElement("br")
+            );
+
+
+            // MENSAJES
+            const mensajes = {
+
+                Efectivo:
+                    "Pago contra entrega. Coordiná tu pedido con Flor del Valle.",
+
+                Transferencia:
+                    "Banco Santander. Cuenta: 0081001203812716.",
+
+                Debito:
+                    "Al finalizar, irás a PayPal. El importe no se carga automáticamente.",
+
+                Credito:
+                    "Al finalizar, irás a PayPal. El importe no se carga automáticamente.",
+
+                MercadoPago:
+                    "Al finalizar, irás al enlace de Flor del Valle en Mercado Pago. Verificá el importe antes de pagar."
+
+            };
+
+            info.appendChild(
+
+                document.createTextNode(
+                    mensajes[metodo] || ""
+                )
+
+            );
+
+        }
+
+
+        // ==================================
+        // FINALIZAR COMPRA
+        // ==================================
+
+        function finalizarCompra() {
+
+            if (carrito.length === 0) {
+
+                alert("Tu carrito está vacío.");
+
+                return;
+
+            }
+
+            const metodo =
+                document.getElementById(
+                    "metodoPago"
+                ).value;
+
+            if (!metodo) {
+
+                alert(
+                    "Seleccioná un método de pago."
+                );
+
+                return;
+
+            }
+
+            const total =
+                calcularTotal();
+
+
+            // ==================================
+            // MERCADO PAGO
+            // ==================================
+
+            if (metodo === "MercadoPago") {
+
+                const continuar = confirm(
+
+                    "Resumen de tu compra:\n\n" +
+
+                    carrito.map(item =>
+
+                        `${item.nombre} x${item.cantidad}: $${item.precio * item.cantidad}`
+
+                    ).join("\n") +
+
+                    "\n\nTOTAL: $" + total + " UYU\n\n" +
+
+                    "Se abrirá tu enlace de Mercado Pago.\n" +
+
+                    "El importe no se carga automáticamente.\n" +
+
+                    "Verificá el monto antes de pagar.\n\n" +
+
+                    "¿Querés continuar?"
+
+                );
+
+                if (continuar) {
+
+                    window.location.assign(
+                        LINK_MERCADO_PAGO
+                    );
+
+                }
+
+                return;
+
+            }
+
+
+            // ==================================
+            // TARJETA DE DÉBITO O CRÉDITO
+            // ==================================
+
+            if (
+
+                metodo === "Debito" ||
+
+                metodo === "Credito"
+
+            ) {
+
+                const continuar = confirm(
+
+                    "Total de tu compra: $" + total +
+
+                    " UYU\n\n" +
+
+                    "Se abrirá PayPal.\n" +
+
+                    "Este enlace no contiene el importe " +
+
+                    "ni una orden de pago.\n\n" +
+
+                    "¿Querés continuar?"
+
+                );
+
+                if (continuar) {
+
+                    window.location.assign(
+                        LINK_PAYPAL
+                    );
+
+                }
+
+                return;
+
+            }
+
+
+            // ==================================
+            // TRANSFERENCIA
+            // ==================================
+
+            if (metodo === "Transferencia") {
+
+                alert(
+
+                    "TRANSFERENCIA BANCARIA\n\n" +
+
+                    "Banco Santander\n" +
+
+                    "Cuenta: 0081001203812716\n\n" +
+
+                    "TOTAL: $" + total + " UYU\n\n" +
+
+                    "Conservá el comprobante y " +
+
+                    "contactá con Flor del Valle."
+
+                );
+
+                return;
+
+            }
+
+
+            // ==================================
+            // EFECTIVO
+            // ==================================
+
+            if (metodo === "Efectivo") {
+
+                alert(
+
+                    "RESUMEN DEL PEDIDO\n\n" +
+
+                    carrito.map(item =>
+
+                        `${item.nombre} x${item.cantidad}: $${item.precio * item.cantidad}`
+
+                    ).join("\n") +
+
+                    "\n\nTOTAL: $" + total + " UYU\n\n" +
+
+                    "Pago en efectivo.\n" +
+
+                    "Contactá con Flor del Valle " +
+
+                    "para confirmar el pedido."
+
+                );
+
+            }
+
+        }
+
+
+        // ==================================
+        // INICIAR CARRITO
+        // ==================================
+
+        actualizarCarrito();
+
+    </script>
+
+</body>
+
+</html>
